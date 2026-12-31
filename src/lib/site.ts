@@ -5,7 +5,6 @@ export const SITE = {
   description:
     "A listener-made hub for sites, apps, prompts, projects, businesses, and meetups built or shared by the We Get To Do This community.",
   showUrl: "https://www.wgtdt.com/",
-  shelfUrl: "https://gettonation.com/shelf/",
   owner: "Ryan Jacobs",
   submitIssueUrl: "https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml",
   updated: "2026-12-31",

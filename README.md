@@ -75,4 +75,4 @@ The repository’s Pages settings use GitHub Actions as the source and `wgtdtind
 
 - Light mode is the default. The theme toggle follows `prefers-color-scheme` until a choice is saved.
 - There are no tracking scripts.
-- [GetToNation’s shelf](https://gettonation.com/shelf/) is a companion list. This site’s job is the community hub.
+- [GetToNation](https://gettonation.com/) is a companion listener site. This site’s job is the community hub.
