@@ -1,20 +1,8 @@
 ---
 import Base from "../layouts/Base.astro";
-import { SITE } from "../lib/site";
+import { SITE, suggestionMailto } from "../lib/site";
 
-const subject = encodeURIComponent("WGTDT Index suggestion");
-const body = encodeURIComponent(
-  [
-    "Title:",
-    "URL:",
-    "Type: Sites & Apps, Prompts, Projects, Listener Businesses, or Meetups & Community",
-    "Creator:",
-    "Episode:",
-    "Show notes link:",
-    "Why it belongs:",
-  ].join("\n"),
-);
-const mailto = `mailto:?subject=${subject}&body=${body}`;
+const mailto = suggestionMailto();
 ---
 <Base
   title="Suggest an item"
@@ -34,10 +22,12 @@ const mailto = `mailto:?subject=${subject}&body=${body}`;
     <h1>Suggest an item</h1>
     <p>
       An item belongs if it was plugged in the donation or supporter section, or if Adam or Jimmy said a listener or producer built or shared it.
-      Send the title, the link if you have one, the creator, and the episode.
+      Send the title, the link if you have one, the creator, what it is, and the episode if you know it.
     </p>
     <p><a class="button" href={mailto}>Email a suggestion</a></p>
-    <p class="muted">The email opens with the fields filled in. Choose the address you want the suggestion to reach.</p>
+    <p class="muted">
+      The email goes to <a href={mailto}>{SITE.submitEmail}</a>, with the subject and fields already filled in.
+    </p>
     <h2>GitHub issue</h2>
     <p>
       The repository includes an issue template, <code>suggest-a-link.yml</code>.

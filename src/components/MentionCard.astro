@@ -1,5 +1,6 @@
 ---
 import { typeLabel, type Item } from "../lib/catalog";
+import { suggestionMailto } from "../lib/site";
 
 interface Props {
   item: Item;
@@ -7,6 +8,13 @@ interface Props {
 }
 
 const { item, reason } = Astro.props;
+const mailto = suggestionMailto({
+  title: item.title,
+  url: item.url,
+  creator: item.creator,
+  what: item.description,
+  episode: item.first_episode,
+});
 ---
 <article class="card" id={item.id}>
   <h3>{item.title}</h3>
@@ -19,5 +27,8 @@ const { item, reason } = Astro.props;
   <p class="muted">{reason}</p>
   {item.notes && <p class="muted">{item.notes}</p>}
   {!item.source && item.first_episode_source && <p class="muted">{item.first_episode_source}</p>}
-  {item.source && <p><a href={item.source}>Source</a></p>}
+  <p class="card-actions">
+    <a class="button secondary" href={mailto}>Send the link</a>
+    {item.source && <a href={item.source}>Source</a>}
+  </p>
 </article>

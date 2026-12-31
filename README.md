@@ -41,7 +41,9 @@ Each linked item has:
 
 Keep one entry per item. A later weekly pass can propose new objects in the same shape.
 
-Suggestions can also come in through the GitHub issue template `suggest-a-link.yml`.
+Suggestions go to `ryanjacobs-4yfskv+wgtdt@mail.grokbot.com`. Use the subject `WGTDT Index suggestion: <title>` and include the title, URL, creator, what it is, and the episode where it was mentioned, if known. The Submit page and the Know the link section open that email with the fields filled in.
+
+The same suggestion can also be filed with the GitHub issue template `suggest-a-link.yml`.
 
 ## Build
 

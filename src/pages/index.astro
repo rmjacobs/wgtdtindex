@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import ItemCard from "../components/ItemCard.astro";
 import MentionCard from "../components/MentionCard.astro";
 import { TYPES, brokenItems, items, listedItems, mentions, prompts } from "../lib/catalog";
-import { SITE } from "../lib/site";
+import { SITE, suggestionMailto } from "../lib/site";
 
 const cards = listedItems();
 const broken = brokenItems();
@@ -78,7 +78,7 @@ const jsonLd = [
       <h2>Know the link?</h2>
       <p class="prose">
         These were named on the show, but the research notes do not have a working link.
-        If you know the address, <a href="/submit/">send it</a>.
+        If you know the address, <a href={suggestionMailto()}>send it</a>.
       </p>
       <div class="card-grid">
         {broken.map((item) => (

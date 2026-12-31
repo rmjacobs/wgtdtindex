@@ -21,6 +21,11 @@ export const GET: APIRoute = () => {
     `- [About](${SITE.url}/about/): Inclusion rule and disclaimer.`,
     `- [Suggest an item](${SITE.url}/submit/): How to send a missing item or link.`,
     "",
+    "## Submissions",
+    "",
+    `Send a missing item or link to ${SITE.submitEmail}. Use the subject "WGTDT Index suggestion: <title>" and include the title, URL, creator, what it is, and the episode where it was mentioned, if known.`,
+    "Suggestions can also be filed with the GitHub issue template suggest-a-link.yml.",
+    "",
     "## Types",
     "",
     ...TYPES.map((entry) => {
