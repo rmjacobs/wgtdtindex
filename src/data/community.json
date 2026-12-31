@@ -16,7 +16,7 @@
   "unlinked_counts_by_type": {
     "Site/App": 0,
     "Prompt": 0,
-    "Project": 7,
+    "Project": 4,
     "Community/Meetup": 0,
     "Listener Business": 0
   },
@@ -1485,31 +1485,6 @@
       }
     },
     {
-      "title": "Clueless Casting",
-      "url": null,
-      "description": "YouTube fishing channel focused largely on stories.",
-      "type": "Project",
-      "creator": "Clueless",
-      "first_episode": 50,
-      "other_episodes": [],
-      "source": "https://www.wgtdt.com/p/the-architecture-of-fear-episode",
-      "source_episode": 50,
-      "qualification": [
-        "donation section"
-      ],
-      "qualification_detail": "Episode 50: the donor promoted the channel in a donation note.",
-      "new_since_first_pass": true,
-      "previous_resource_titles": [],
-      "first_transcript_timestamp": "01:28:38",
-      "notes": "The donor signed as Clueless. A same-named YouTube channel exists, but its identity could not be confirmed.",
-      "id": "clueless-casting",
-      "source_check": {
-        "status": 200,
-        "result": "ok",
-        "final_url": "https://www.wgtdt.com/p/the-architecture-of-fear-episode"
-      }
-    },
-    {
       "title": "Practical Apologetics",
       "url": null,
       "description": "Podcast started by a listener who credits the hosts’ book recommendations with helping him become a Christian.",
@@ -1531,30 +1506,6 @@
       "notes": "A podcast with this name exists under Kenneth Willis, but no URL was given on the show.",
       "id": "practical-apologetics",
       "source_check": null
-    },
-    {
-      "id": "daily-proverbs-bot",
-      "title": "Daily Proverbs bot",
-      "url": null,
-      "description": "Grok Bot that gives Ryan a daily grounding from Proverbs along with ten national and ten local news stories related to the chapter.",
-      "type": "Project",
-      "creator": "Ryan Jacobs",
-      "first_episode": 59,
-      "other_episodes": [],
-      "source": "https://www.wgtdt.com/p/faith-fear-and-forgiveness-episode",
-      "source_episode": 59,
-      "qualification": [
-        "donation section"
-      ],
-      "qualification_detail": "Episode 59: Ryan described his Proverbs bot in a donation note.",
-      "new_since_first_pass": true,
-      "previous_resource_titles": [],
-      "notes": "No URL or exact prompt text was shared.",
-      "source_check": {
-        "status": 200,
-        "result": "ok",
-        "final_url": "https://www.wgtdt.com/p/faith-fear-and-forgiveness-episode"
-      }
     },
     {
       "id": "challenge-coin-stands",
@@ -1580,30 +1531,6 @@
         "status": 200,
         "result": "ok",
         "final_url": "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
-      }
-    },
-    {
-      "id": "texas-photo-zine",
-      "title": "Texas photo-zine",
-      "url": null,
-      "description": "Photo-zine with photographs of Texas, sent to the hosts.",
-      "type": "Project",
-      "creator": "Dusan Maletic",
-      "first_episode": 61,
-      "other_episodes": [],
-      "source": "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode",
-      "source_episode": 61,
-      "qualification": [
-        "donation section"
-      ],
-      "qualification_detail": "Episode 61: Dusan Maletic sent his photo-zines with a donation.",
-      "new_since_first_pass": true,
-      "previous_resource_titles": [],
-      "notes": "Physical gift; no online link found.",
-      "source_check": {
-        "status": 200,
-        "result": "ok",
-        "final_url": "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode"
       }
     },
     {
