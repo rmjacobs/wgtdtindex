@@ -1,62 +1,64 @@
 name: Suggest a link
-description: Suggest a link, resource, book, tool, project, or prompt mentioned on We Get To Do This.
+description: Suggest a site, app, prompt, project, listener business, or meetup from the We Get To Do This community.
 title: "Suggest: "
 labels: ["suggestion"]
 body:
   - type: markdown
     attributes:
       value: |
-        WGTDT Index is a listener-made index. It is not affiliated with or run by We Get To Do This.
-        Please suggest only things that were mentioned on the show or in its show notes.
+        WGTDT Index is a listener-made hub. It is not affiliated with or run by We Get To Do This.
+        An item belongs if it was plugged in the show’s donation or supporter section, or if Adam or Jimmy said a listener or producer built or shared it.
   - type: input
     id: title
     attributes:
       label: Title
-      description: The name of the link, book, tool, project, or prompt.
+      description: The name of the site, app, prompt, project, business, or meetup.
     validations:
       required: true
   - type: input
     id: url
     attributes:
       label: URL
-      description: Leave blank if the show named it without a link.
+      description: Leave blank if you know the name but not the link.
     validations:
       required: false
   - type: dropdown
-    id: category
+    id: type
     attributes:
-      label: Category
+      label: Type
       options:
+        - Sites & Apps
         - Prompts
-        - Community Projects
-        - Bible & Prayer Tools
-        - Books
-        - Podcasts & Shows
-        - Organizations & Ministries
-        - Supporter & Listener Businesses
+        - Projects
+        - Listener Businesses
         - Meetups & Community
-        - From the Hosts
-        - News & Clips
     validations:
       required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator
+      description: Who built or shared it, if you know.
+    validations:
+      required: false
   - type: input
     id: episode
     attributes:
-      label: Episode number or show-notes post
-      description: For example, Episode 71, or the newsletter title.
+      label: Episode number
+      description: For example, Episode 71.
     validations:
       required: true
   - type: input
-    id: person
+    id: source
     attributes:
-      label: Who mentioned or made it
-      description: Optional. Use the name as it was said on the show, if you know it.
+      label: Show-notes link
+      description: The wgtdt.com post where it was mentioned, if you have it.
     validations:
       required: false
   - type: textarea
     id: notes
     attributes:
-      label: What was said, and where
-      description: A short note, and a link to the show notes if you have one.
+      label: Why it belongs
+      description: A short note on the donation plug, or on Adam or Jimmy saying a listener or producer built or shared it.
     validations:
       required: true

@@ -66,9 +66,9 @@ const graph = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
           <span class="brand-name">WGTDT Index</span>
         </a>
         <nav class="nav-desktop" aria-label="Primary">
-          <a href="/search/" aria-current={current === "search" ? "page" : undefined}>Index</a>
-          <a href="/episodes/" aria-current={current === "episodes" ? "page" : undefined}>Episodes</a>
+          <a href="/" aria-current={current === "home" ? "page" : undefined}>Hub</a>
           <a href="/prompts/" aria-current={current === "prompts" ? "page" : undefined}>Prompts</a>
+          <a href="/#know-the-link">Know the link?</a>
           <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
           <a href="/submit/" aria-current={current === "submit" ? "page" : undefined}>Submit</a>
         </nav>
@@ -99,9 +99,9 @@ const graph = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     </footer>
     <nav class="tabbar" aria-label="Mobile">
       <a href="/" aria-current={current === "home" ? "page" : undefined}>Home</a>
-      <a href="/search/" aria-current={current === "search" ? "page" : undefined}>Index</a>
-      <a href="/episodes/" aria-current={current === "episodes" ? "page" : undefined}>Episodes</a>
       <a href="/prompts/" aria-current={current === "prompts" ? "page" : undefined}>Prompts</a>
+      <a href="/#know-the-link">Unlinked</a>
+      <a href="/submit/" aria-current={current === "submit" ? "page" : undefined}>Submit</a>
       <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
     </nav>
     <script src="/app.js" defer></script>

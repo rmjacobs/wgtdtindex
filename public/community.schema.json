@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://wgtdtindex.com/community.schema.json",
+  "title": "WGTDT community hub dataset",
+  "type": "object",
+  "required": ["generated", "scope", "items", "unlinked_mentions", "total_items"],
+  "properties": {
+    "generated": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "scope": { "type": "string" },
+    "total_items": { "type": "integer", "minimum": 1 },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/item" }
+    },
+    "unlinked_mentions": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/mention" }
+    }
+  },
+  "$defs": {
+    "type": {
+      "enum": ["Site/App", "Prompt", "Project", "Community/Meetup", "Listener Business"]
+    },
+    "check": {
+      "type": "object",
+      "required": ["result"],
+      "properties": {
+        "status": { "type": ["integer", "null"] },
+        "result": { "type": "string" },
+        "final_url": { "type": "string" },
+        "error": { "type": "string" }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["id", "title", "url", "description", "type", "creator", "first_episode", "source"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "type": { "$ref": "#/$defs/type" },
+        "creator": { "type": ["string", "null"] },
+        "first_episode": { "type": ["integer", "null"] },
+        "other_episodes": { "type": "array", "items": { "type": "integer" } },
+        "source": { "type": ["string", "null"] },
+        "source_episode": { "type": ["integer", "null"] },
+        "source_note": { "type": "string" },
+        "url_check": { "$ref": "#/$defs/check" },
+        "prompt_text": { "type": "string" },
+        "prompt_file_url": { "type": ["string", "null"] },
+        "prompt_page": { "type": "string" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "Prompt" } }, "required": ["type"] },
+          "then": {
+            "required": ["prompt_text"],
+            "properties": { "prompt_text": { "type": "string", "minLength": 1 } }
+          }
+        }
+      ]
+    },
+    "mention": {
+      "type": "object",
+      "required": ["id", "title", "description", "type", "creator", "first_episode"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "title": { "type": "string", "minLength": 1 },
+        "url": { "type": "null" },
+        "description": { "type": "string" },
+        "type": { "$ref": "#/$defs/type" },
+        "creator": { "type": ["string", "null"] },
+        "first_episode": { "type": ["integer", "null"] },
+        "source": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

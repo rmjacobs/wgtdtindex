@@ -1,0 +1,23 @@
+---
+import { typeLabel, type Item } from "../lib/catalog";
+
+interface Props {
+  item: Item;
+  reason: string;
+}
+
+const { item, reason } = Astro.props;
+---
+<article class="card" id={item.id}>
+  <h3>{item.title}</h3>
+  {item.creator && <p class="creator">By {item.creator}</p>}
+  <p>{item.description}</p>
+  <div class="meta">
+    <span class="pill">{typeLabel(item.type)}</span>
+    {item.first_episode !== null && <span class="muted">mentioned in Ep {item.first_episode}</span>}
+  </div>
+  <p class="muted">{reason}</p>
+  {item.notes && <p class="muted">{item.notes}</p>}
+  {!item.source && item.first_episode_source && <p class="muted">{item.first_episode_source}</p>}
+  {item.source && <p><a href={item.source}>Source</a></p>}
+</article>

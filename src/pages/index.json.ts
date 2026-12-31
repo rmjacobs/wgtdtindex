@@ -1,10 +1,10 @@
 import type { APIRoute } from "astro";
-import dataset from "../data/resources.json";
+import dataset from "../data/community.json";
 import { SITE } from "../lib/site";
 
 export const GET: APIRoute = () => {
   const body = {
-    schema: "https://wgtdtindex.com/resources.schema.json",
+    schema: `${SITE.url}/community.schema.json`,
     documentation: `${SITE.url}/about/`,
     ...dataset,
   };

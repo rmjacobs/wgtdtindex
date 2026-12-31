@@ -1,9 +1,9 @@
 export const SITE = {
   name: "WGTDT Index",
   url: "https://wgtdtindex.com",
-  tagline: "A listener-made index of We Get To Do This",
+  tagline: "What the WGTDT community builds and shares",
   description:
-    "A listener-made index of links, books, tools, community projects, and AI prompts mentioned on We Get To Do This with Adam Curry and Pastor Jimmy Pruitt.",
+    "A listener-made hub for sites, apps, prompts, projects, businesses, and meetups built or shared by the We Get To Do This community.",
   showUrl: "https://www.wgtdt.com/",
   shelfUrl: "https://gettonation.com/shelf/",
   owner: "Ryan Jacobs",

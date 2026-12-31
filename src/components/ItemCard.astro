@@ -1,0 +1,39 @@
+---
+import { hostOf, isBroken, promptHref, searchBlob, typeLabel, typeSlug, type Item } from "../lib/catalog";
+
+interface Props {
+  item: Item;
+}
+
+const { item } = Astro.props;
+const broken = isBroken(item);
+const prompt = item.type === "Prompt" && Boolean(item.prompt_text);
+const httpOnly = item.url?.startsWith("http://wgtdtsearch.com");
+---
+<article
+  class="card"
+  id={item.id}
+  data-entry
+  data-text={searchBlob(item)}
+  data-type={typeSlug(item.type)}
+  data-creator={(item.creator ?? "").toLowerCase()}
+>
+  <h2>
+    {prompt ? <a href={promptHref(item)}>{item.title}</a> : item.title}
+  </h2>
+  {item.creator && <p class="creator">By {item.creator}</p>}
+  <p>{item.description}</p>
+  <div class="meta">
+    <span class="pill">{typeLabel(item.type)}</span>
+    {item.first_episode !== null && <span class="muted">mentioned in Ep {item.first_episode}</span>}
+  </div>
+  {item.source_note && <p class="muted">{item.source_note}</p>}
+  {!item.source && item.first_episode_source && <p class="muted">{item.first_episode_source}</p>}
+  {httpOnly && <p class="muted">This address works over http.</p>}
+  <div class="card-actions">
+    {item.url && !broken && <a class="button" href={item.url}>Open {hostOf(item.url)}</a>}
+    {prompt && <a class="button secondary" href={promptHref(item)}>Read prompt</a>}
+    {prompt && <button class="button secondary" type="button" data-copy-url={`/prompts/${item.id}.txt`}>Copy prompt</button>}
+    {item.source && <a href={item.source}>Source</a>}
+  </div>
+</article>

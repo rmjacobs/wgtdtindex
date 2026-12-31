@@ -1,54 +1,47 @@
 # WGTDT Index
 
-A listener-made index of links, books, tools, community projects, and AI prompts mentioned on [We Get To Do This](https://www.wgtdt.com/) with Adam Curry and Pastor Jimmy Pruitt.
+A listener-made hub for what the [We Get To Do This](https://www.wgtdt.com/) community builds and shares: sites and apps, AI prompts, projects, listener businesses, and meetups.
 
 Made by a listener. Not affiliated with or run by We Get To Do This.
 
 The site is static. It is meant for GitHub Pages at [wgtdtindex.com](https://wgtdtindex.com). It is not published yet.
 
+## What belongs here
+
+An item belongs if it is plugged in the show’s donation or supporter section, or if Adam or Jimmy say a listener or producer built or shared it.
+
+News clips, general books, other people’s podcasts, organizations, host projects, and Scripture links stay out unless they meet that rule.
+
 ## Data
 
-`src/data/resources.json` is the single source of truth. `src/data/resources.schema.json` validates it.
+`src/data/community.json` is the single source of truth. `src/data/community.schema.json` validates it.
 
-Each linked entry has:
+Each linked item has:
 
+- `id`, a stable slug of lowercase letters, numbers, and hyphens
 - `title`, `url`, `description`
-- `category` (the research category) and `display_category` / `category_slug` (the site category)
-- `episodes` with episode number, post title, and date
-- `sources` pointing back to the show notes
-- `mentioned_or_created_by`
-- `slug`, the stable permalink key
-- `updated`
-- prompt fields when the entry is a prompt: `prompt_slug`, `prompt_file`, `prompt_local`, `prompt_text`, `prompt_summary`, `prompt_pages`
+- `type`: `Site/App`, `Prompt`, `Project`, `Listener Business`, or `Community/Meetup`
+- `creator`
+- `first_episode`, or `null` when the item was not named on air
+- `source`, the show-notes post, or `null` when no post exists
+- `url_check` when a link has been checked
+- prompt fields when the item is a prompt: `prompt_text`, and `prompt_file_url` or `prompt_page` when an original is known
 
-`unlinked_mentions` holds things the show named when no URL was found. They render in the index and are marked as named without a link.
+`unlinked_mentions` holds things the show named when no working link is known. They appear in **Know the link?** on the home page. An item whose address no longer opens, such as a 404, is listed there too, without a dead link.
 
-Prompt text lives in `src/data/prompts/`. The gratitude journal prompt is also stored as `prompt_text` in the JSON, because it was printed in the show notes.
+## How to add an item
 
-Research categories map onto the site like this:
+1. Open `src/data/community.json`.
+2. Add one object to `items`, or to `unlinked_mentions` if there is no working link.
+3. Give it a unique `id`. Do not change an existing `id`; prompt pages use it.
+4. Set `type` to one of the five types above.
+5. If it is a prompt, paste the full text into `prompt_text`.
+6. Set `total_items` to the number of objects in `items`.
+7. Run `npm run validate`.
 
-| Research category | Site category |
-|---|---|
-| Prompts | Prompts |
-| Community Projects | Community Projects |
-| Bible & Prayer Tools | Bible & Prayer Tools |
-| Scripture links | Bible & Prayer Tools |
-| Books | Books |
-| Podcasts & Shows | Podcasts & Shows |
-| Organizations & Ministries | Organizations & Ministries |
-| Supporter & Listener Businesses | Supporter & Listener Businesses |
-| Meetups & Community | Meetups & Community |
-| From the Hosts | From the Hosts |
-| Articles, Videos & Clips | News & Clips |
+Keep one entry per item. A later weekly pass can propose new objects in the same shape.
 
-## Add or edit an entry
-
-1. Edit `src/data/resources.json`.
-2. Give a new entry a unique `slug` of lowercase letters, numbers, and hyphens. Do not change an existing slug; that is the permalink.
-3. Set `display_category` and `category_slug` to one of the site categories above.
-4. If the entry is a prompt with a text file, put the file in `src/data/prompts/` and set `prompt_slug` and `prompt_local`.
-5. Update `generated` and, if the public count changes, `total_resources`. The validator currently expects 98 linked entries.
-6. Run `npm run validate`.
+Suggestions can also come in through the GitHub issue template `suggest-a-link.yml`.
 
 ## Build
 
@@ -68,7 +61,7 @@ Useful generated files:
 - `/sitemap.xml`
 - `/robots.txt`
 - `/feed.xml`
-- `/prompts/<slug>.txt` for prompts whose text is in the dataset
+- `/prompts/<id>.txt` for each prompt
 
 ## Deploy later
 
@@ -76,11 +69,10 @@ The workflow in `.github/workflows/pages.yml` builds the site and deploys it wit
 
 When you are ready to publish:
 
-1. Put this repository on GitHub.
-2. In the repository settings, set Pages to GitHub Actions, and set the custom domain to `wgtdtindex.com`.
-3. Keep the `CNAME` file. It contains `wgtdtindex.com`.
-4. Run the “Deploy to GitHub Pages” workflow by hand.
-5. Point the domain’s DNS at GitHub Pages.
+1. In the repository settings, set Pages to GitHub Actions, and set the custom domain to `wgtdtindex.com`.
+2. Keep the `CNAME` file. It contains `wgtdtindex.com`.
+3. Run the “Deploy to GitHub Pages” workflow by hand.
+4. Point the domain’s DNS at GitHub Pages.
 
 Do not turn on automatic deploys until the design is approved.
 
@@ -88,4 +80,4 @@ Do not turn on automatic deploys until the design is approved.
 
 - Light mode is the default. The theme toggle follows `prefers-color-scheme` until a choice is saved.
 - There are no tracking scripts.
-- [GetToNation’s shelf](https://gettonation.com/shelf/) is a companion list. Overlap is fine. This site’s job is the index.
+- [GetToNation’s shelf](https://gettonation.com/shelf/) is a companion list. This site’s job is the community hub.

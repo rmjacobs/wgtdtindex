@@ -1,36 +1,45 @@
 import type { APIRoute } from "astro";
-import { allEntries, heading, latestDate, promptText } from "../lib/catalog";
+import { brokenItems, items, mentions, typeLabel } from "../lib/catalog";
 import { SITE } from "../lib/site";
+
+function block(item: (typeof items)[number], extra: string[] = []) {
+  const lines = [
+    `## ${item.title}`,
+    "",
+    `- Type: ${typeLabel(item.type)}`,
+    `- Description: ${item.description}`,
+  ];
+  if (item.creator) lines.push(`- Creator: ${item.creator}`);
+  if (item.first_episode !== null) lines.push(`- Mentioned in Ep ${item.first_episode}`);
+  if (item.url && item.url_check?.result !== "error") lines.push(`- Link: ${item.url}`);
+  if (item.source) lines.push(`- Source: ${item.source}`);
+  if (item.source_note) lines.push(`- Note: ${item.source_note}`);
+  lines.push(...extra);
+  if (item.prompt_text) {
+    lines.push("", "### Prompt text", "", item.prompt_text.trimEnd());
+  }
+  lines.push("");
+  return lines;
+}
 
 export const GET: APIRoute = () => {
   const chunks = [
     `# ${SITE.name}`,
     "",
-    `> Full index export. Made by a listener. Not affiliated with or run by We Get To Do This.`,
+    "> Community hub export. Made by a listener. Not affiliated with or run by We Get To Do This.",
     "",
     `Last updated: ${SITE.updated}`,
     "",
+    "# Items",
+    "",
   ];
-  for (const entry of allEntries) {
-    const path = entry.prompt_slug ? `/prompts/${entry.prompt_slug}/` : `/entries/${entry.slug}/`;
-    chunks.push(`## ${heading(entry)}`);
-    chunks.push("");
-    chunks.push(`- URL on this site: ${SITE.url}${path}`);
-    chunks.push(`- Category: ${entry.display_category}`);
-    chunks.push(`- Description: ${entry.description}`);
-    if (entry.url) chunks.push(`- Link: ${entry.url}`);
-    if (entry.mentioned_or_created_by) chunks.push(`- Person: ${entry.mentioned_or_created_by}`);
-    chunks.push(`- Last updated: ${latestDate(entry)}`);
-    chunks.push(`- Episodes: ${entry.episodes.map((e) => (e.episode === null ? e.post : `Episode ${e.episode}`)).join("; ")}`);
-    chunks.push(`- Sources: ${entry.sources.join("; ")}`);
-    const text = promptText(entry);
-    if (text) {
-      chunks.push("");
-      chunks.push("### Prompt text");
-      chunks.push("");
-      chunks.push(text.trimEnd());
-    }
-    chunks.push("");
+  for (const item of items) {
+    const extra = brokenItems().some((broken) => broken.id === item.id)
+      ? ["- Link status: the address does not currently open a working page."]
+      : [];
+    chunks.push(...block(item, extra));
   }
+  chunks.push("# Know the link?", "");
+  for (const item of mentions) chunks.push(...block(item, ["- Link status: no confirmed link."]));
   return new Response(chunks.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 };

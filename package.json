@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Listener-made index of links, resources, and prompts mentioned on We Get To Do This.",
+  "description": "Listener-made hub for what the We Get To Do This community builds and shares.",
   "scripts": {
     "validate": "node scripts/validate.mjs",
     "dev": "npm run validate && astro dev",

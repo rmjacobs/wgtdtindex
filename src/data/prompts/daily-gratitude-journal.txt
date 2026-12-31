@@ -1,1 +1,0 @@
-Generate a Daily Gratitude Journal, save it in Spaces, send it every morning at 5am.

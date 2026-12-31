@@ -1,12 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
-import EntryCard from "../components/EntryCard.astro";
-import { categories, categoryCount, latestEntries, resources, unlinked } from "../lib/catalog";
+import ItemCard from "../components/ItemCard.astro";
+import MentionCard from "../components/MentionCard.astro";
+import { TYPES, brokenItems, items, listedItems, mentions, prompts } from "../lib/catalog";
 import { SITE } from "../lib/site";
 
-const latest = latestEntries(8);
-const prompts = resources.filter((e) => e.category_slug === "prompts");
-const projects = resources.filter((e) => e.category_slug === "community-projects");
+const cards = listedItems();
+const broken = brokenItems();
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -17,14 +17,26 @@ const jsonLd = [
     publisher: { "@type": "Person", name: SITE.owner },
     potentialAction: {
       "@type": "SearchAction",
-      target: `${SITE.url}/search/?q={search_term_string}`,
+      target: `${SITE.url}/?q={search_term_string}`,
       "query-input": "required name=search_term_string",
     },
   },
   {
     "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "WGTDT community hub",
+    numberOfItems: cards.length,
+    itemListElement: cards.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: item.title,
+      url: item.type === "Prompt" ? `${SITE.url}/prompts/${item.id}/` : item.url,
+    })),
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE.url + "/" }],
+    itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` }],
   },
 ];
 ---
@@ -32,69 +44,49 @@ const jsonLd = [
   <section class="hero">
     <div class="hero-inner">
       <p class="kicker">For the Get To Nation</p>
-      <h1>Every link the show has pointed to.</h1>
+      <h1>What the community builds and shares.</h1>
       <p class="lede">
-        A listener-made index of the books, tools, prompts, projects, and pages mentioned on We Get To Do This.
-        Doers give time, talent, and treasure. This index keeps the trail.
+        Sites, apps, prompts, projects, listener businesses, and meetups from We Get To Do This.
+        {items.length} items, {prompts().length} prompts, and {mentions.length + broken.length} names still waiting for a working address.
       </p>
-      <form class="search-form" action="/search/" method="get" role="search">
-        <label class="skip" for="home-q">Search the index</label>
-        <input id="home-q" type="search" name="q" placeholder="Find a book, prompt, person, or episode" />
+      <form class="search-form" data-filter-form action="/" method="get" role="search">
+        <label class="skip" for="home-q">Search the hub</label>
+        <input id="home-q" type="search" name="q" placeholder="Search by title, creator, or description" />
         <button class="button" type="submit">Search</button>
       </form>
-      <div class="hero-actions">
-        <a class="button secondary" href="/search/">Browse all {resources.length} entries</a>
-        <a class="button secondary" href={SITE.shelfUrl}>GetToNation’s shelf</a>
-      </div>
     </div>
   </section>
 
   <div class="wrap">
     <section class="section" style="margin-top: 28px;">
-      <div class="section-head">
-        <h2>Categories</h2>
-        <a href="/categories/">All categories</a>
-      </div>
-      <p class="slash-list">
-        {categories.map((category, i) => (
-          <>
-            <a href={`/categories/${category.slug}/`}>
-              {i > 0 && <span class="sep" aria-hidden="true">/</span>}
-              {category.name}<sup>{categoryCount(category.slug)}</sup>
-            </a>
-          </>
+      <div class="chips" role="group" aria-label="Filter by type">
+        <button class="chip" type="button" data-type-filter="" aria-pressed="true">Everything</button>
+        {TYPES.map((entry) => (
+          <button class="chip" type="button" data-type-filter={entry.slug} aria-pressed="false">{entry.label}</button>
         ))}
+      </div>
+      <p class="status-live" data-filter-status aria-live="polite"></p>
+      <noscript>
+        <p>Search and type filters need JavaScript. Every item is listed below.</p>
+      </noscript>
+      <div class="card-grid">
+        {cards.map((item) => <ItemCard item={item} />)}
+      </div>
+    </section>
+
+    <section class="section" id="know-the-link">
+      <h2>Know the link?</h2>
+      <p class="prose">
+        These were named on the show, but the research notes do not have a working link.
+        If you know the address, <a href="/submit/">send it</a>.
       </p>
-      <p class="muted">News & Clips is the archive of articles, videos, and clips. Counts are the {resources.length} linked entries. {unlinked.length} further mentions have no URL in the research notes.</p>
-    </section>
-
-    <section class="section">
-      <div class="section-head">
-        <h2>Latest additions</h2>
-        <a href="/search/">Full index</a>
-      </div>
       <div class="card-grid">
-        {latest.map((entry) => <EntryCard entry={entry} headingLevel="h3" />)}
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head">
-        <h2>Prompts</h2>
-        <a href="/prompts/">Prompts library</a>
-      </div>
-      <div class="card-grid">
-        {prompts.map((entry) => <EntryCard entry={entry} headingLevel="h3" />)}
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="section-head">
-        <h2>Community projects</h2>
-        <a href="/categories/community-projects/">All projects</a>
-      </div>
-      <div class="card-grid">
-        {projects.map((entry) => <EntryCard entry={entry} headingLevel="h3" />)}
+        {broken.map((item) => (
+          <MentionCard item={item} reason="The address given on the show does not currently open a working page, so it is listed here without a link." />
+        ))}
+        {mentions.map((item) => (
+          <MentionCard item={item} reason="No confirmed link was found." />
+        ))}
       </div>
     </section>
   </div>

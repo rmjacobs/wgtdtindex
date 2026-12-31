@@ -1,34 +1,44 @@
 ---
 import Base from "../../layouts/Base.astro";
-import EntryCard from "../../components/EntryCard.astro";
-import { resources } from "../../lib/catalog";
+import ItemCard from "../../components/ItemCard.astro";
+import { prompts } from "../../lib/catalog";
 import { SITE } from "../../lib/site";
 
-const prompts = resources.filter((e) => e.category_slug === "prompts");
+const list = prompts();
 ---
 <Base
-  title="Prompts library"
-  description="AI prompts shared on We Get To Do This, with full text, credit, episode, and a plain-text copy."
+  title="Prompts"
+  description="AI and agent prompts shared by the We Get To Do This community, with full text and a plain-text copy."
   path="/prompts/"
   current="prompts"
-  jsonLd={{
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    name: "WGTDT prompts",
-    numberOfItems: prompts.length,
-    itemListElement: prompts.map((entry, index) => ({
-      "@type": "ListItem",
-      position: index + 1,
-      name: entry.title,
-      url: `${SITE.url}/prompts/${entry.prompt_slug}/`,
-    })),
-  }}
+  jsonLd={[
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: "Community prompts",
+      numberOfItems: list.length,
+      itemListElement: list.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.title,
+        url: `${SITE.url}/prompts/${item.id}/`,
+      })),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+        { "@type": "ListItem", position: 2, name: "Prompts", item: `${SITE.url}/prompts/` },
+      ],
+    },
+  ]}
 >
   <div class="wrap">
-    <h1>Prompts library</h1>
-    <p class="prose">Prompts listeners and hosts shared so someone else can build the thing. Each prompt has its own page, a copy button, and a plain-text file.</p>
-    <div class="entry-list">
-      {prompts.map((entry) => <EntryCard entry={entry} />)}
+    <h1>Prompts</h1>
+    <p class="prose">Prompts shared so someone else can build the thing. Each one has the full text, a copy button, and a plain-text file.</p>
+    <div class="card-grid">
+      {list.map((item) => <ItemCard item={item} />)}
     </div>
   </div>
 </Base>

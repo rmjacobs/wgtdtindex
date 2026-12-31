@@ -1,11 +1,11 @@
 ---
 import Base from "../layouts/Base.astro";
-import { resources, unlinked } from "../lib/catalog";
+import { brokenItems, items, mentions, prompts } from "../lib/catalog";
 import { SITE } from "../lib/site";
 ---
 <Base
   title="About"
-  description="WGTDT Index is made by a listener. It is not affiliated with or run by We Get To Do This."
+  description="WGTDT Index is a listener-made hub for what the We Get To Do This community builds and shares. It is not affiliated with or run by the show."
   path="/about/"
   current="about"
   jsonLd={{
@@ -18,27 +18,29 @@ import { SITE } from "../lib/site";
   }}
 >
   <article class="wrap prose">
-    <h1>About this index</h1>
+    <h1>About this hub</h1>
     <p><strong>Made by a listener. Not affiliated with or run by We Get To Do This.</strong></p>
     <p>
-      WGTDT Index is kept by {SITE.owner}, a listener who plans to offer it to the show and the community.
+      WGTDT Index is kept by {SITE.owner}, a listener. It gathers what the community builds and shares:
+      sites and apps, AI prompts, projects, listener businesses, and meetups.
       The show is We Get To Do This, with Adam Curry and Pastor Jimmy Pruitt, at <a href={SITE.showUrl}>wgtdt.com</a>.
     </p>
+    <h2>What belongs here</h2>
     <p>
-      The Get To Nation is what the community calls itself. Listeners are doers, and they give time, talent, and treasure.
-      This site’s job is indexing: every link, resource, book, tool, community project, and shared AI prompt the research notes could tie to the show.
+      An item belongs if it is plugged in the show’s donation or supporter section, or if Adam or Jimmy say a listener or producer built or shared it.
     </p>
     <p>
-      The current dataset has {resources.length} linked entries and {unlinked.length} mentions with no URL.
-      It was compiled from the wgtdt.com archive and related public files. Last updated {SITE.updated}.
+      The current list has {items.length} items and {mentions.length} mentions without a confirmed link.
+      {brokenItems().length === 1 ? "One item" : `${brokenItems().length} items`} had an address that no longer opens, so {brokenItems().length === 1 ? "it is" : "they are"} listed under Know the link.
+      {prompts().length} prompts include the full text. Last updated {SITE.updated}.
     </p>
     <h2>Companion listener sites</h2>
     <ul>
       <li><a href="https://gettonation.com/">GetToNation</a>, by Dustin Persek, including <a href={SITE.shelfUrl}>the mentioned shelf</a>.</li>
       <li><a href="https://wegettolearnthis.com/">We Get To Learn This</a>, by Ronald Konijnenburg.</li>
-      <li><a href="http://wgtdtsearch.com">WGTDT Search</a>, noted in the research as redirecting over http.</li>
+      <li><a href="http://wgtdtsearch.com">WGTDT Search</a>, which works over http.</li>
     </ul>
-    <p>Those sites are credited here. This index does not copy their logos, the show’s cover art, or other assets.</p>
+    <p>Those sites are credited here. This hub does not copy their logos, the show’s cover art, or other assets.</p>
     <h2>For machines</h2>
     <ul>
       <li><a href="/llms.txt">llms.txt</a></li>
