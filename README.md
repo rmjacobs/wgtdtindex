@@ -4,7 +4,7 @@ A listener-made hub for what the [We Get To Do This](https://www.wgtdt.com/) com
 
 Made by a listener. Not affiliated with or run by We Get To Do This.
 
-The site is static. It is meant for GitHub Pages at [wgtdtindex.com](https://wgtdtindex.com). It is not published yet.
+The site is static and hosted on GitHub Pages at [wgtdtindex.com](https://wgtdtindex.com).
 
 ## What belongs here
 
@@ -27,12 +27,12 @@ Each linked item has:
 - `url_check` when a link has been checked
 - prompt fields when the item is a prompt: `prompt_text`, and `prompt_file_url` or `prompt_page` when an original is known
 
-`unlinked_mentions` holds things the show named when no working link is known. They appear in **Know the link?** on the home page. An item whose address no longer opens, such as a 404, is listed there too, without a dead link.
+The site and its exports (`/index.json`, `/llms.txt`, `/llms-full.txt`, `/feed.xml`) publish only items with a working link. `unlinked_mentions` is optional and keeps research notes on things the show named when no link is known. Those entries, and any item whose `url_check.result` is `error`, stay hidden. To publish one, put it in `items` with a working `url` and update or remove its `url_check`.
 
 ## How to add an item
 
 1. Open `src/data/community.json`.
-2. Add one object to `items`, or to `unlinked_mentions` if there is no working link.
+2. Add one object with a working `url` to `items`.
 3. Give it a unique `id`. Do not change an existing `id`; prompt pages use it.
 4. Set `type` to one of the five types above.
 5. If it is a prompt, paste the full text into `prompt_text`.
@@ -41,7 +41,7 @@ Each linked item has:
 
 Keep one entry per item. A later weekly pass can propose new objects in the same shape.
 
-Suggestions go to `ryanjacobs-4yfskv+wgtdt@mail.grokbot.com`. Use the subject `WGTDT Index suggestion: <title>` and include the title, URL, creator, what it is, and the episode where it was mentioned, if known. The Submit page and the Know the link section open that email with the fields filled in.
+The site invites listeners to send in items at `/submit/`. Suggestions go to `additions@wgtdtindex.com`, which Cloudflare Email Routing forwards to the Grok Bot inbox. Use the subject `WGTDT Index suggestion: <title>` and include the title, URL, creator, what it is, and the episode where it was mentioned, if known. The Add an item page opens that email with the fields filled in.
 
 The same suggestion can also be filed with the GitHub issue template `suggest-a-link.yml`.
 
@@ -65,18 +65,11 @@ Useful generated files:
 - `/feed.xml`
 - `/prompts/<id>.txt` for each prompt
 
-## Deploy later
+## Deploy
 
-The workflow in `.github/workflows/pages.yml` builds the site and deploys it with `actions/deploy-pages`. It runs only when started by hand (`workflow_dispatch`).
+The workflow in `.github/workflows/pages.yml` builds the site and deploys it with `actions/deploy-pages` on every push to `main`. It can also be started by hand (`workflow_dispatch`).
 
-When you are ready to publish:
-
-1. In the repository settings, set Pages to GitHub Actions, and set the custom domain to `wgtdtindex.com`.
-2. Keep the `CNAME` file. It contains `wgtdtindex.com`.
-3. Run the “Deploy to GitHub Pages” workflow by hand.
-4. Point the domain’s DNS at GitHub Pages.
-
-Do not turn on automatic deploys until the design is approved.
+The repository’s Pages settings use GitHub Actions as the source and `wgtdtindex.com` as the custom domain. The domain’s DNS is managed in Cloudflare and points at GitHub Pages.
 
 ## Local notes
 

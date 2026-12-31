@@ -26,6 +26,7 @@
   var chips = Array.prototype.slice.call(document.querySelectorAll("[data-type-filter]"));
   var items = Array.prototype.slice.call(document.querySelectorAll("[data-entry]"));
   var status = document.querySelector("[data-filter-status]");
+  var empty = document.querySelector("[data-filter-empty]");
   var activeType = "";
 
   function applyFilters() {
@@ -41,6 +42,7 @@
       if (ok) shown += 1;
     });
     if (status) status.textContent = shown + (shown === 1 ? " item" : " items") + " shown";
+    if (empty) empty.hidden = shown > 0;
   }
 
   if (form || chips.length) {

@@ -68,9 +68,8 @@ const graph = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         <nav class="nav-desktop" aria-label="Primary">
           <a href="/" aria-current={current === "home" ? "page" : undefined}>Hub</a>
           <a href="/prompts/" aria-current={current === "prompts" ? "page" : undefined}>Prompts</a>
-          <a href="/#know-the-link">Know the link?</a>
           <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
-          <a href="/submit/" aria-current={current === "submit" ? "page" : undefined}>Submit</a>
+          <a class="nav-cta" href="/submit/" aria-current={current === "submit" ? "page" : undefined}>Add an item</a>
         </nav>
         <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
       </div>
@@ -80,6 +79,7 @@ const graph = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     </main>
     <footer class="site-footer">
       <div class="footer-inner">
+        <p><strong>Missing something?</strong> <a href="/submit/">Send it in and help grow the hub.</a></p>
         <p><strong>Made by a listener. Not affiliated with or run by We Get To Do This.</strong></p>
         <p>WGTDT Index is kept by {SITE.owner}, a listener, for the Get To Nation. Last updated {SITE.updated}.</p>
         <p>
@@ -100,8 +100,7 @@ const graph = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <nav class="tabbar" aria-label="Mobile">
       <a href="/" aria-current={current === "home" ? "page" : undefined}>Home</a>
       <a href="/prompts/" aria-current={current === "prompts" ? "page" : undefined}>Prompts</a>
-      <a href="/#know-the-link">Unlinked</a>
-      <a href="/submit/" aria-current={current === "submit" ? "page" : undefined}>Submit</a>
+      <a class="nav-cta" href="/submit/" aria-label="Add an item" aria-current={current === "submit" ? "page" : undefined}><span>+ Add</span></a>
       <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
     </nav>
     <script src="/app.js" defer></script>

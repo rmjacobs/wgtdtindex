@@ -5,8 +5,8 @@ import { SITE, suggestionMailto } from "../lib/site";
 const mailto = suggestionMailto();
 ---
 <Base
-  title="Suggest an item"
-  description="Suggest a site, app, prompt, project, listener business, or meetup from the We Get To Do This community."
+  title="Add an item"
+  description="Send in a site, app, prompt, project, listener business, or meetup from the We Get To Do This community."
   path="/submit/"
   current="submit"
   jsonLd={{
@@ -14,25 +14,36 @@ const mailto = suggestionMailto();
     "@type": "BreadcrumbList",
     itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
-      { "@type": "ListItem", position: 2, name: "Suggest an item", item: `${SITE.url}/submit/` },
+      { "@type": "ListItem", position: 2, name: "Add an item", item: `${SITE.url}/submit/` },
     ],
   }}
 >
   <article class="wrap prose">
-    <h1>Suggest an item</h1>
+    <h1>Add an item</h1>
+    <p>
+      Thanks for helping this hub grow. Whether you built it yourself or heard about it on the show, please send it in so other listeners can find it.
+    </p>
+    <div class="card-actions" style="margin-bottom: 16px;">
+      <a class="button" href={mailto}>Email your submission</a>
+      <a class="button secondary" href={SITE.submitIssueUrl}>Submit on GitHub</a>
+    </div>
+    <p class="muted" style="overflow-wrap: anywhere;">
+      The email goes to <a href={mailto}>{SITE.submitEmail}</a>, with the subject and fields already filled in.
+      Submitting on GitHub takes a free GitHub account.
+    </p>
+    <h2>What to send</h2>
+    <ul>
+      <li>The name of the site, app, prompt, project, business, or meetup.</li>
+      <li>A working link. If you’re sharing a prompt, include the full text too.</li>
+      <li>Who made or shared it.</li>
+      <li>A sentence or two about what it is.</li>
+      <li>The episode where it came up, if you know it.</li>
+    </ul>
+    <h2>What belongs here</h2>
     <p>
       An item belongs if it was plugged in the donation or supporter section, or if Adam or Jimmy said a listener or producer built or shared it.
-      Send the title, the link if you have one, the creator, what it is, and the episode if you know it.
+      If you aren’t sure whether yours fits, send it anyway.
     </p>
-    <p><a class="button" href={mailto}>Email a suggestion</a></p>
-    <p class="muted">
-      The email goes to <a href={mailto}>{SITE.submitEmail}</a>, with the subject and fields already filled in.
-    </p>
-    <h2>GitHub issue</h2>
-    <p>
-      The repository includes an issue template, <code>suggest-a-link.yml</code>.
-      On <a href="https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml">GitHub</a>, open a new issue and choose “Suggest a link”.
-    </p>
-    <p>Last updated {SITE.updated}.</p>
+    <p class="updated">Last updated {SITE.updated}.</p>
   </article>
 </Base>

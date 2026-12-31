@@ -21,7 +21,8 @@ if (!validate(data)) {
 }
 
 const ids = new Set();
-for (const entry of [...data.items, ...data.unlinked_mentions]) {
+const mentions = data.unlinked_mentions ?? [];
+for (const entry of [...data.items, ...mentions]) {
   if (ids.has(entry.id)) {
     console.error(`Duplicate id: ${entry.id}`);
     process.exit(1);
@@ -42,11 +43,12 @@ for (const prompt of prompts) {
   }
 }
 
-for (const mention of data.unlinked_mentions) {
+for (const mention of mentions) {
   if (mention.url) {
     console.error(`Unlinked mention ${mention.id} should not have a url`);
     process.exit(1);
   }
 }
 
-console.log(`Schema OK: ${data.items.length} items, ${data.unlinked_mentions.length} unlinked mentions, ${prompts.length} prompts.`);
+const hidden = mentions.length + data.items.filter((item) => item.url_check?.result === "error").length;
+console.log(`Schema OK: ${data.items.length} items, ${prompts.length} prompts. ${hidden} entries without a working link will be hidden.`);

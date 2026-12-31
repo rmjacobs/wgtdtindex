@@ -1,5 +1,5 @@
 import type { APIRoute } from "astro";
-import { TYPES, items, mentions, prompts } from "../lib/catalog";
+import { TYPES, items, prompts } from "../lib/catalog";
 import { SITE } from "../lib/site";
 
 export const GET: APIRoute = () => {
@@ -10,16 +10,15 @@ export const GET: APIRoute = () => {
     "",
     "An item belongs if it is plugged in the show's donation or supporter section, or if Adam or Jimmy say a listener or producer built or shared it.",
     "",
-    `Last updated: ${SITE.updated}. ${items.length} items, ${prompts().length} prompts, ${mentions.length} mentions without a confirmed link.`,
-    "One listed address, freestatefp.com, currently returns 404 and is shown without a link.",
+    `Last updated: ${SITE.updated}. ${items.length} items, including ${prompts().length} prompts.`,
+    `Listeners are encouraged to send in missing items at ${SITE.url}/submit/.`,
     "",
     "## Key pages",
     "",
     `- [Home](${SITE.url}/): Search, type filters, and the community card grid.`,
     `- [Prompts](${SITE.url}/prompts/): Shared prompts with full text.`,
-    `- [Know the link?](${SITE.url}/#know-the-link): Mentions and broken addresses.`,
+    `- [Add an item](${SITE.url}/submit/): How to send in something you built or a missing item.`,
     `- [About](${SITE.url}/about/): Inclusion rule and disclaimer.`,
-    `- [Suggest an item](${SITE.url}/submit/): How to send a missing item or link.`,
     "",
     "## Submissions",
     "",
@@ -35,7 +34,7 @@ export const GET: APIRoute = () => {
     "",
     "## Machine-readable",
     "",
-    `- [index.json](${SITE.url}/index.json): Full dataset.`,
+    `- [index.json](${SITE.url}/index.json): All listed items.`,
     `- [llms-full.txt](${SITE.url}/llms-full.txt): All items and prompt text.`,
     `- [RSS](${SITE.url}/feed.xml): Items.`,
     `- [Sitemap](${SITE.url}/sitemap.xml): Pages.`,

@@ -3,7 +3,7 @@
   "$id": "https://wgtdtindex.com/community.schema.json",
   "title": "WGTDT community hub dataset",
   "type": "object",
-  "required": ["generated", "scope", "items", "unlinked_mentions", "total_items"],
+  "required": ["generated", "scope", "items", "total_items"],
   "properties": {
     "generated": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
     "scope": { "type": "string" },

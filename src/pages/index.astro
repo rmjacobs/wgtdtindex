@@ -1,12 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import ItemCard from "../components/ItemCard.astro";
-import MentionCard from "../components/MentionCard.astro";
-import { TYPES, brokenItems, items, listedItems, mentions, prompts } from "../lib/catalog";
-import { SITE, suggestionMailto } from "../lib/site";
+import SubmitCallout from "../components/SubmitCallout.astro";
+import { TYPES, items as cards, prompts } from "../lib/catalog";
+import { SITE } from "../lib/site";
 
-const cards = listedItems();
-const broken = brokenItems();
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -47,13 +45,17 @@ const jsonLd = [
       <h1>What the community builds and shares.</h1>
       <p class="lede">
         Sites, apps, prompts, projects, listener businesses, and meetups from We Get To Do This.
-        {items.length} items, {prompts().length} prompts, and {mentions.length + broken.length} names still waiting for a working address.
+        {cards.length} items so far, including {prompts().length} prompts.
       </p>
       <form class="search-form" data-filter-form action="/" method="get" role="search">
         <label class="skip" for="home-q">Search the hub</label>
         <input id="home-q" type="search" name="q" placeholder="Search by title, creator, or description" />
         <button class="button" type="submit">Search</button>
       </form>
+      <div class="hero-actions hero-invite">
+        <p>Built something, or know something that’s missing?</p>
+        <a class="button secondary" href="/submit/">Add an item</a>
+      </div>
     </div>
   </section>
 
@@ -69,25 +71,12 @@ const jsonLd = [
       <noscript>
         <p>Search and type filters need JavaScript. Every item is listed below.</p>
       </noscript>
+      <p data-filter-empty hidden>Nothing here matches that search yet. If you know where to find it, you can add it below.</p>
       <div class="card-grid">
         {cards.map((item) => <ItemCard item={item} />)}
       </div>
     </section>
 
-    <section class="section" id="know-the-link">
-      <h2>Know the link?</h2>
-      <p class="prose">
-        These were named on the show, but the research notes do not have a working link.
-        If you know the address, <a href={suggestionMailto()}>send it</a>.
-      </p>
-      <div class="card-grid">
-        {broken.map((item) => (
-          <MentionCard item={item} reason="The address given on the show does not currently open a working page, so it is listed here without a link." />
-        ))}
-        {mentions.map((item) => (
-          <MentionCard item={item} reason="No confirmed link was found." />
-        ))}
-      </div>
-    </section>
+    <SubmitCallout />
   </div>
 </Base>

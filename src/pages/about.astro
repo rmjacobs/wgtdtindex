@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
-import { brokenItems, items, mentions, prompts } from "../lib/catalog";
+import SubmitCallout from "../components/SubmitCallout.astro";
+import { items, prompts } from "../lib/catalog";
 import { SITE } from "../lib/site";
 ---
 <Base
@@ -28,12 +29,12 @@ import { SITE } from "../lib/site";
     <h2>What belongs here</h2>
     <p>
       An item belongs if it is plugged in the show’s donation or supporter section, or if Adam or Jimmy say a listener or producer built or shared it.
+      Each listing needs a working link so other listeners can find it.
     </p>
     <p>
-      The current list has {items.length} items and {mentions.length} mentions without a confirmed link.
-      {brokenItems().length === 1 ? "One item" : `${brokenItems().length} items`} had an address that no longer opens, so {brokenItems().length === 1 ? "it is" : "they are"} listed under Know the link.
-      {prompts().length} prompts include the full text. Last updated {SITE.updated}.
+      The current list has {items.length} items, including {prompts().length} prompts with the full text. Last updated {SITE.updated}.
     </p>
+    <SubmitCallout />
     <h2>Companion listener sites</h2>
     <ul>
       <li><a href="https://gettonation.com/">GetToNation</a>, by Dustin Persek, including <a href={SITE.shelfUrl}>the mentioned shelf</a>.</li>

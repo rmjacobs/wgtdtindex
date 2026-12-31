@@ -38,10 +38,6 @@ export const TYPES: { type: ItemType; label: string; slug: string }[] = [
   { type: "Community/Meetup", label: "Meetups & Community", slug: "meetups-and-community" },
 ];
 
-export const data = dataset;
-export const items = dataset.items as Item[];
-export const mentions = dataset.unlinked_mentions as Item[];
-
 export function typeLabel(type: ItemType): string {
   return TYPES.find((entry) => entry.type === type)?.label ?? type;
 }
@@ -50,17 +46,13 @@ export function typeSlug(type: ItemType): string {
   return TYPES.find((entry) => entry.type === type)?.slug ?? type;
 }
 
-export function isBroken(item: Item): boolean {
+function isBroken(item: Item): boolean {
   return item.url_check?.result === "error";
 }
 
-export function listedItems(): Item[] {
-  return items.filter((item) => !isBroken(item));
-}
-
-export function brokenItems(): Item[] {
-  return items.filter((item) => isBroken(item));
-}
+// Only items with a working link are published. Unlinked mentions and broken
+// items stay in community.json for reference.
+export const items = (dataset.items as Item[]).filter((item) => item.url && !isBroken(item));
 
 export function prompts(): Item[] {
   return items.filter((item) => item.type === "Prompt" && item.prompt_text);

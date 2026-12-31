@@ -19,9 +19,9 @@ body:
     id: url
     attributes:
       label: URL
-      description: Leave blank if you know the name but not the link.
+      description: A working link where listeners can find it.
     validations:
-      required: false
+      required: true
   - type: dropdown
     id: type
     attributes:
@@ -53,6 +53,13 @@ body:
     attributes:
       label: Show-notes link
       description: The wgtdt.com post where it was mentioned, if you have it.
+    validations:
+      required: false
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt text
+      description: If you’re sharing a prompt, paste the full text here.
     validations:
       required: false
   - type: textarea

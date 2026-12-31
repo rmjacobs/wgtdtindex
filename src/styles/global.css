@@ -166,6 +166,17 @@ a:hover { text-decoration-thickness: 2px; }
   background: rgba(255, 212, 121, 0.14);
 }
 
+.nav-desktop a.nav-cta {
+  background: var(--brass);
+  color: #122b56;
+  font-weight: 700;
+  padding: 0 18px;
+  margin-left: 8px;
+  white-space: nowrap;
+}
+
+.nav-desktop a.nav-cta[aria-current="page"] { background: var(--gold); }
+
 .theme-toggle {
   margin-left: auto;
   border: 1px solid rgba(255, 212, 121, 0.45);
@@ -266,6 +277,37 @@ button.button {
 }
 
 .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+
+.hero-invite { align-items: center; gap: 10px 16px; margin-top: 20px; }
+
+.hero-invite p { margin: 0; font-weight: 600; }
+
+.hero-invite .button.secondary { border-color: var(--gold); color: var(--gold); }
+
+.hero-invite .button.secondary:hover { background: rgba(255, 212, 121, 0.14); }
+
+.callout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 32px;
+  margin: 36px 0 12px;
+  padding: 28px 24px;
+  border-radius: 16px;
+  background: var(--navy);
+  color: #f4f7fc;
+}
+
+.callout > div { flex: 1 1 320px; }
+
+.callout h2 { color: #fff; }
+
+.callout p { margin: 0; max-width: 42rem; color: #d5deee; }
+
+.callout .button { flex: none; padding: 0 24px; }
+
+.callout + h2 { margin-top: 36px; }
 
 main { padding: 0 0 24px; }
 
@@ -456,7 +498,7 @@ html[data-theme="dark"] .pill.brass { background: #3a2c16; color: #ffd479; }
   right: 0;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   background: var(--surface);
   border-top: 1px solid var(--line);
   min-height: var(--tab-h);
@@ -474,6 +516,17 @@ html[data-theme="dark"] .pill.brass { background: #3a2c16; color: #ffd479; }
 }
 
 .tabbar a[aria-current="page"] { color: var(--accent); font-weight: 700; }
+
+.tabbar a.nav-cta span {
+  background: var(--brass);
+  color: #122b56;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  line-height: 1.2;
+}
 
 .crumbs {
   display: flex;
@@ -522,6 +575,7 @@ html[data-theme="dark"] .pill.brass { background: #3a2c16; color: #ffd479; }
   .card-grid { grid-template-columns: 1fr 1fr; }
   .filter-bar { grid-template-columns: 2fr 1fr 1fr 1fr; }
   .hero { padding: 52px 0 56px; }
+  .callout { padding: 36px 40px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

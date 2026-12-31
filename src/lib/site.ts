@@ -7,7 +7,8 @@ export const SITE = {
   showUrl: "https://www.wgtdt.com/",
   shelfUrl: "https://gettonation.com/shelf/",
   owner: "Ryan Jacobs",
-  submitEmail: "ryanjacobs-4yfskv+wgtdt@mail.grokbot.com",
+  submitEmail: "additions@wgtdtindex.com",
+  submitIssueUrl: "https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml",
   updated: "2026-12-30",
   locale: "en_US",
 } as const;
@@ -28,8 +29,7 @@ export function suggestionMailto(options: {
     `What it is: ${options.what ?? ""}`,
     `Episode where it was mentioned, if known: ${options.episode ?? ""}`,
   ].join("\n");
-  const recipient = SITE.submitEmail.replace("+", "%2B");
-  return `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  return `mailto:${SITE.submitEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
 export function absoluteUrl(path: string): string {

@@ -1,6 +1,7 @@
 ---
 import Base from "../../layouts/Base.astro";
 import ItemCard from "../../components/ItemCard.astro";
+import SubmitCallout from "../../components/SubmitCallout.astro";
 import { prompts } from "../../lib/catalog";
 import { SITE } from "../../lib/site";
 
@@ -40,5 +41,10 @@ const list = prompts();
     <div class="card-grid">
       {list.map((item) => <ItemCard item={item} />)}
     </div>
+    <SubmitCallout
+      heading="Have a prompt to share?"
+      text="If you wrote a prompt the community could build with, or know one from the show that’s missing here, send it in."
+      action="Share a prompt"
+    />
   </div>
 </Base>
