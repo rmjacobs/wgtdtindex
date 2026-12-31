@@ -104,5 +104,21 @@ const graph = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
     </nav>
     <script src="/app.js" defer></script>
+    <script is:inline>
+      (function () {
+        var user = ["add", "itions"].join("");
+        var host = ["wgtdt", "index"].join("");
+        var tld = ["c", "om"].join("");
+        document.querySelectorAll("[data-suggest]").forEach(function (button) {
+          button.addEventListener("click", function () {
+            var subject = button.getAttribute("data-subject") || "WGTDT Index suggestion: <title>";
+            var body = button.getAttribute("data-body") || "";
+            location.href = "mailto:" + user + "@" + host + "." + tld
+              + "?subject=" + encodeURIComponent(subject)
+              + "&body=" + encodeURIComponent(body);
+          });
+        });
+      })();
+    </script>
   </body>
 </html>

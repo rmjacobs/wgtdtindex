@@ -12,6 +12,7 @@ export const GET: APIRoute = () => {
     schema: `${SITE.url}/community.schema.json`,
     documentation: `${SITE.url}/about/`,
     submit: `${SITE.url}/submit/`,
+    submitIssue: SITE.submitIssueUrl,
     ...published,
     counts_by_type: counts,
     total_items: items.length,

@@ -7,29 +7,29 @@ export const SITE = {
   showUrl: "https://www.wgtdt.com/",
   shelfUrl: "https://gettonation.com/shelf/",
   owner: "Ryan Jacobs",
-  submitEmail: "additions@wgtdtindex.com",
   submitIssueUrl: "https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml",
   updated: "2026-12-30",
   locale: "en_US",
 } as const;
 
-export function suggestionMailto(options: {
+export function suggestionDraft(options: {
   title?: string;
   url?: string | null;
   creator?: string | null;
   what?: string;
   episode?: number | null;
-} = {}): string {
+} = {}): { subject: string; body: string } {
   const title = options.title?.trim() || "<title>";
-  const subject = `WGTDT Index suggestion: ${title}`;
-  const body = [
-    `Title: ${options.title?.trim() ?? ""}`,
-    `URL: ${options.url ?? ""}`,
-    `Creator: ${options.creator ?? ""}`,
-    `What it is: ${options.what ?? ""}`,
-    `Episode where it was mentioned, if known: ${options.episode ?? ""}`,
-  ].join("\n");
-  return `mailto:${SITE.submitEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  return {
+    subject: `WGTDT Index suggestion: ${title}`,
+    body: [
+      `Title: ${options.title?.trim() ?? ""}`,
+      `URL: ${options.url ?? ""}`,
+      `Creator: ${options.creator ?? ""}`,
+      `What it is: ${options.what ?? ""}`,
+      `Episode where it was mentioned, if known: ${options.episode ?? ""}`,
+    ].join("\n"),
+  };
 }
 
 export function absoluteUrl(path: string): string {

@@ -29,6 +29,7 @@ export const GET: APIRoute = () => {
     "",
     `Last updated: ${SITE.updated}`,
     `Add an item: ${SITE.url}/submit/`,
+    `GitHub issue template: ${SITE.submitIssueUrl}`,
     "",
     "# Items",
     "",

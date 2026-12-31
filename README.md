@@ -41,9 +41,9 @@ The site and its exports (`/index.json`, `/llms.txt`, `/llms-full.txt`, `/feed.x
 
 Keep one entry per item. A later weekly pass can propose new objects in the same shape.
 
-The site invites listeners to send in items at `/submit/`. Suggestions go to `additions@wgtdtindex.com`, which Cloudflare Email Routing forwards to the Grok Bot inbox. Use the subject `WGTDT Index suggestion: <title>` and include the title, URL, creator, what it is, and the episode where it was mentioned, if known. The Add an item page opens that email with the fields filled in.
+The site invites listeners to send in items at [wgtdtindex.com/submit/](https://wgtdtindex.com/submit/). The Suggest a link button opens an email with the subject `WGTDT Index suggestion: <title>` and fields for the title, URL, creator, what it is, and the episode where it was mentioned, if known. The address is assembled in the browser so it is not published as plain text.
 
-The same suggestion can also be filed with the GitHub issue template `suggest-a-link.yml`.
+The same suggestion can also be filed with the GitHub issue template [`suggest-a-link.yml`](https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml).
 
 ## Build
 

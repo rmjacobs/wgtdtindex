@@ -1,8 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
-import { SITE, suggestionMailto } from "../lib/site";
-
-const mailto = suggestionMailto();
+import SuggestButton from "../components/SuggestButton.astro";
+import { SITE } from "../lib/site";
 ---
 <Base
   title="Add an item"
@@ -24,13 +23,19 @@ const mailto = suggestionMailto();
       Thanks for helping this hub grow. Whether you built it yourself or heard about it on the show, please send it in so other listeners can find it.
     </p>
     <div class="card-actions" style="margin-bottom: 16px;">
-      <a class="button" href={mailto}>Email your submission</a>
+      <SuggestButton label="Suggest a link" />
       <a class="button secondary" href={SITE.submitIssueUrl}>Submit on GitHub</a>
     </div>
-    <p class="muted" style="overflow-wrap: anywhere;">
-      The email goes to <a href={mailto}>{SITE.submitEmail}</a>, with the subject and fields already filled in.
+    <p class="muted">
+      Suggest a link opens an email with the subject and fields already filled in.
       Submitting on GitHub takes a free GitHub account.
     </p>
+    <noscript>
+      <p class="muted">
+        JavaScript is off, so write to additions [at] wgtdtindex [dot] com.
+        Use the subject “WGTDT Index suggestion: &lt;title&gt;” and include the title, URL, creator, what it is, and the episode where it was mentioned, if known.
+      </p>
+    </noscript>
     <h2>What to send</h2>
     <ul>
       <li>The name of the site, app, prompt, project, business, or meetup.</li>
