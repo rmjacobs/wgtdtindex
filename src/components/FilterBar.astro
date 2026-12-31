@@ -1,0 +1,38 @@
+---
+import { categories, episodePages, peoplePages } from "../lib/catalog";
+
+const episodes = episodePages();
+const people = peoplePages();
+---
+<form class="filter-bar" data-filter-form action="/search/" method="get" role="search">
+  <label>
+    <span class="muted">Search</span>
+    <input type="search" name="q" placeholder="Title, person, episode, or description" />
+  </label>
+  <label>
+    <span class="muted">Category</span>
+    <select name="category">
+      <option value="">All categories</option>
+      {categories.map((c) => <option value={c.slug}>{c.name}</option>)}
+    </select>
+  </label>
+  <label>
+    <span class="muted">Episode</span>
+    <select name="episode">
+      <option value="">All episodes</option>
+      {episodes.map((ep) => <option value={String(ep.number)}>Episode {ep.number}</option>)}
+    </select>
+  </label>
+  <label>
+    <span class="muted">Person</span>
+    <select name="person">
+      <option value="">Anyone</option>
+      {people.map((p) => <option value={p.slug}>{p.name}</option>)}
+    </select>
+  </label>
+  <button class="button" type="submit">Filter</button>
+</form>
+<p class="status-live" data-filter-status aria-live="polite"></p>
+<noscript>
+  <p>Search and filters need JavaScript for instant results. Every entry is listed below, and the category, episode, and person pages work without JavaScript.</p>
+</noscript>

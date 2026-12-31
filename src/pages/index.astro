@@ -1,0 +1,101 @@
+---
+import Base from "../layouts/Base.astro";
+import EntryCard from "../components/EntryCard.astro";
+import { categories, categoryCount, latestEntries, resources, unlinked } from "../lib/catalog";
+import { SITE } from "../lib/site";
+
+const latest = latestEntries(8);
+const prompts = resources.filter((e) => e.category_slug === "prompts");
+const projects = resources.filter((e) => e.category_slug === "community-projects");
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE.name,
+    url: SITE.url,
+    description: SITE.description,
+    publisher: { "@type": "Person", name: SITE.owner },
+    potentialAction: {
+      "@type": "SearchAction",
+      target: `${SITE.url}/search/?q={search_term_string}`,
+      "query-input": "required name=search_term_string",
+    },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: SITE.url + "/" }],
+  },
+];
+---
+<Base title={SITE.name} description={SITE.description} path="/" current="home" jsonLd={jsonLd}>
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="kicker">For the Get To Nation</p>
+      <h1>Every link the show has pointed to.</h1>
+      <p class="lede">
+        A listener-made index of the books, tools, prompts, projects, and pages mentioned on We Get To Do This.
+        Doers give time, talent, and treasure. This index keeps the trail.
+      </p>
+      <form class="search-form" action="/search/" method="get" role="search">
+        <label class="skip" for="home-q">Search the index</label>
+        <input id="home-q" type="search" name="q" placeholder="Find a book, prompt, person, or episode" />
+        <button class="button" type="submit">Search</button>
+      </form>
+      <div class="hero-actions">
+        <a class="button secondary" href="/search/">Browse all {resources.length} entries</a>
+        <a class="button secondary" href={SITE.shelfUrl}>GetToNation’s shelf</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="section" style="margin-top: 28px;">
+      <div class="section-head">
+        <h2>Categories</h2>
+        <a href="/categories/">All categories</a>
+      </div>
+      <p class="slash-list">
+        {categories.map((category, i) => (
+          <>
+            <a href={`/categories/${category.slug}/`}>
+              {i > 0 && <span class="sep" aria-hidden="true">/</span>}
+              {category.name}<sup>{categoryCount(category.slug)}</sup>
+            </a>
+          </>
+        ))}
+      </p>
+      <p class="muted">News & Clips is the archive of articles, videos, and clips. Counts are the {resources.length} linked entries. {unlinked.length} further mentions have no URL in the research notes.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Latest additions</h2>
+        <a href="/search/">Full index</a>
+      </div>
+      <div class="card-grid">
+        {latest.map((entry) => <EntryCard entry={entry} headingLevel="h3" />)}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Prompts</h2>
+        <a href="/prompts/">Prompts library</a>
+      </div>
+      <div class="card-grid">
+        {prompts.map((entry) => <EntryCard entry={entry} headingLevel="h3" />)}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Community projects</h2>
+        <a href="/categories/community-projects/">All projects</a>
+      </div>
+      <div class="card-grid">
+        {projects.map((entry) => <EntryCard entry={entry} headingLevel="h3" />)}
+      </div>
+    </section>
+  </div>
+</Base>

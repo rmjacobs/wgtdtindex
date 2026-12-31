@@ -1,0 +1,62 @@
+name: Suggest a link
+description: Suggest a link, resource, book, tool, project, or prompt mentioned on We Get To Do This.
+title: "Suggest: "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        WGTDT Index is a listener-made index. It is not affiliated with or run by We Get To Do This.
+        Please suggest only things that were mentioned on the show or in its show notes.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      description: The name of the link, book, tool, project, or prompt.
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Leave blank if the show named it without a link.
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Prompts
+        - Community Projects
+        - Bible & Prayer Tools
+        - Books
+        - Podcasts & Shows
+        - Organizations & Ministries
+        - Supporter & Listener Businesses
+        - Meetups & Community
+        - From the Hosts
+        - News & Clips
+    validations:
+      required: true
+  - type: input
+    id: episode
+    attributes:
+      label: Episode number or show-notes post
+      description: For example, Episode 71, or the newsletter title.
+    validations:
+      required: true
+  - type: input
+    id: person
+    attributes:
+      label: Who mentioned or made it
+      description: Optional. Use the name as it was said on the show, if you know it.
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: What was said, and where
+      description: A short note, and a link to the show notes if you have one.
+    validations:
+      required: true

@@ -1,0 +1,25 @@
+{
+  "name": "wgtdt-index",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Listener-made index of links, resources, and prompts mentioned on We Get To Do This.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "dev": "npm run validate && astro dev",
+    "build": "npm run validate && astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "astro": "^5.16.6"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.6",
+    "@fontsource-variable/figtree": "^5.2.10",
+    "@fontsource/gloock": "^5.2.8",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^5.9.3"
+  }
+}

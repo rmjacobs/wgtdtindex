@@ -1,0 +1,34 @@
+---
+import Base from "../../layouts/Base.astro";
+import EntryCard from "../../components/EntryCard.astro";
+import { resources } from "../../lib/catalog";
+import { SITE } from "../../lib/site";
+
+const prompts = resources.filter((e) => e.category_slug === "prompts");
+---
+<Base
+  title="Prompts library"
+  description="AI prompts shared on We Get To Do This, with full text, credit, episode, and a plain-text copy."
+  path="/prompts/"
+  current="prompts"
+  jsonLd={{
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "WGTDT prompts",
+    numberOfItems: prompts.length,
+    itemListElement: prompts.map((entry, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: entry.title,
+      url: `${SITE.url}/prompts/${entry.prompt_slug}/`,
+    })),
+  }}
+>
+  <div class="wrap">
+    <h1>Prompts library</h1>
+    <p class="prose">Prompts listeners and hosts shared so someone else can build the thing. Each prompt has its own page, a copy button, and a plain-text file.</p>
+    <div class="entry-list">
+      {prompts.map((entry) => <EntryCard entry={entry} />)}
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,48 @@
+---
+import Base from "../layouts/Base.astro";
+import { SITE } from "../lib/site";
+
+const subject = encodeURIComponent("WGTDT Index suggestion");
+const body = encodeURIComponent(
+  [
+    "Title:",
+    "URL:",
+    "Category:",
+    "Episode or show-notes post:",
+    "Who mentioned or made it:",
+    "What was said:",
+    "Show notes link:",
+  ].join("\n"),
+);
+const mailto = `mailto:?subject=${subject}&body=${body}`;
+---
+<Base
+  title="Suggest a link"
+  description="Suggest a link, book, tool, project, or prompt mentioned on We Get To Do This."
+  path="/submit/"
+  current="submit"
+  jsonLd={{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+      { "@type": "ListItem", position: 2, name: "Suggest a link", item: `${SITE.url}/submit/` },
+    ],
+  }}
+>
+  <article class="wrap prose">
+    <h1>Suggest a link</h1>
+    <p>
+      If the show mentioned something that is missing, send the title, the URL if there is one, the episode, and where it appeared.
+      Please suggest only things from We Get To Do This or its show notes.
+    </p>
+    <p><a class="button" href={mailto}>Email a suggestion</a></p>
+    <p class="muted">The email opens with the fields filled in. Choose the address you want the suggestion to reach.</p>
+    <h2>GitHub issue</h2>
+    <p>
+      The repository includes an issue template, <code>suggest-a-link.yml</code>, with the same fields.
+      Once the GitHub repository is public, open a new issue and choose “Suggest a link”.
+    </p>
+    <p>Last updated {SITE.updated}.</p>
+  </article>
+</Base>

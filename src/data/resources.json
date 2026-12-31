@@ -1,0 +1,3216 @@
+{
+  "schema_version": "1.0.0",
+  "generated": "2026-12-30",
+  "site": "https://wgtdtindex.com",
+  "primary_source": "https://www.wgtdt.com (Substack archive: 61 posts, 2026-07-22 to 2026-12-30, all read)",
+  "other_sources": [
+    "https://media.rss.com/we-get-to-do-this/feed.xml (71 episodes, podcast:transcript VTT for each)",
+    "https://files.curry.com/ (prompt files)",
+    "gettonation.com/shelf (cross-check only)"
+  ],
+  "source_categories": [
+    "Articles, Videos & Clips",
+    "Bible & Prayer Tools",
+    "Books",
+    "Community Projects",
+    "From the Hosts",
+    "Meetups & Community",
+    "Organizations & Ministries",
+    "Podcasts & Shows",
+    "Prompts",
+    "Supporter & Listener Businesses"
+  ],
+  "display_categories": [
+    {
+      "name": "Prompts",
+      "slug": "prompts",
+      "priority": "primary"
+    },
+    {
+      "name": "Community Projects",
+      "slug": "community-projects",
+      "priority": "primary"
+    },
+    {
+      "name": "Bible & Prayer Tools",
+      "slug": "bible-and-prayer-tools",
+      "priority": "primary"
+    },
+    {
+      "name": "Books",
+      "slug": "books",
+      "priority": "primary"
+    },
+    {
+      "name": "Podcasts & Shows",
+      "slug": "podcasts-and-shows",
+      "priority": "primary"
+    },
+    {
+      "name": "Organizations & Ministries",
+      "slug": "organizations-and-ministries",
+      "priority": "primary"
+    },
+    {
+      "name": "Supporter & Listener Businesses",
+      "slug": "supporter-and-listener-businesses",
+      "priority": "primary"
+    },
+    {
+      "name": "Meetups & Community",
+      "slug": "meetups-and-community",
+      "priority": "primary"
+    },
+    {
+      "name": "From the Hosts",
+      "slug": "from-the-hosts",
+      "priority": "primary"
+    },
+    {
+      "name": "News & Clips",
+      "slug": "news-and-clips",
+      "priority": "archive"
+    }
+  ],
+  "resources": [
+    {
+      "title": "8,000 baptized in a Corpus Christi revival - The 700 Club",
+      "url": "https://www.youtube.com/shorts/kF-ZNmapx38",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "8,000 baptized in a Corpus Christi revival - The 700 Club"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "8-000-baptized-in-a-corpus-christi-revival-the-700-club",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "A little Dutch for Pastor Jimmy - from Bart",
+      "url": "https://youtube.com/shorts/dCAyzoHHMr0",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "A little Dutch for Pastor Jimmy - from Bart"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "a-little-dutch-for-pastor-jimmy-from-bart",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "Beyond Belief - Justin Baro’s interview with the executive producer (Cross Currents)",
+      "url": "https://www.youtube.com/watch?v=oAEg__MNcZM",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 53,
+          "post": "The Uncomfortable Truth - Episode 53",
+          "date": "2026-10-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-uncomfortable-truth-episode-53"
+      ],
+      "note_labels": [
+        "Beyond Belief - Justin Baro’s interview with the executive producer (Cross Currents)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "beyond-belief-justin-baro-s-interview-with-the-executive-producer-cross",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-10-07",
+      "kind": "resource"
+    },
+    {
+      "title": "Beyond the Magic Box: 7 Stages of Real AI Operations",
+      "url": "https://www.linkedin.com/pulse/beyond-magic-box-7-stages-real-ai-operations-jacob-burton-6ubsc/",
+      "category": "Articles, Videos & Clips",
+      "description": "Article on LinkedIn.",
+      "mentioned_or_created_by": "Jacob Burton",
+      "episodes": [
+        {
+          "episode": 67,
+          "post": "Elohim Element - Episode 67",
+          "date": "2026-12-14"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/elohim-element-episode-67"
+      ],
+      "note_labels": [
+        "Beyond the Magic Box: 7 Stages of Real AI Operations - Jacob Burton"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "beyond-the-magic-box-7-stages-of-real-ai-operations",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-14",
+      "kind": "resource"
+    },
+    {
+      "title": "CD sales and the physical-music revival - CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "CD sales and the physical-music revival - CNBC"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "cd-sales-and-the-physical-music-revival-cnbc",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-21",
+      "kind": "resource"
+    },
+    {
+      "title": "Dario Amodei - We Must Pace the Frontier",
+      "url": "https://www.darioamodei.com/",
+      "category": "Articles, Videos & Clips",
+      "description": "Essay.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 50,
+          "post": "The Architecture of Fear - Episode 50",
+          "date": "2026-09-16"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-architecture-of-fear-episode"
+      ],
+      "note_labels": [
+        "Dario Amodei - We Must Pace the Frontier"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "dario-amodei-we-must-pace-the-frontier",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-09-16",
+      "kind": "resource"
+    },
+    {
+      "title": "Finland downed a suspected Russian cruise missile - DW",
+      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "Finland downed a suspected Russian cruise missile - DW"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "finland-downed-a-suspected-russian-cruise-missile-dw",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "Flu, COVID and RSV: a ‘tripledemic’ for the holidays - USA Today",
+      "url": "https://www.usatoday.com/story/news/health/2026/12/21/flu-covid-rsv-tripledemic-holidays/93300886007/",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "Flu, COVID and RSV: a ‘tripledemic’ for the holidays - USA Today"
+      ],
+      "http_status": "402",
+      "url_check": "paywall/blocked",
+      "prompt_file": null,
+      "slug": "flu-covid-and-rsv-a-tripledemic-for-the-holidays-usa-today",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "Foundry School - U.S. Department of State announcement",
+      "url": "https://www.state.gov/releases/office-of-the-spokesperson/2026/09/trump-administration-launches-foundry-school-to-build-the-workforce-behind-americas-manufacturing-comeback",
+      "category": "Articles, Videos & Clips",
+      "description": "Government announcement.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 49,
+          "post": "Guardrails - Episode 49",
+          "date": "2026-09-09"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/guardrails-episode-49"
+      ],
+      "note_labels": [
+        "Foundry School - U.S. Department of State announcement"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "foundry-school-u-s-department-of-state-announcement",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-09-09",
+      "kind": "resource"
+    },
+    {
+      "title": "Genevieve Laster on YouTube",
+      "url": "https://www.youtube.com/@Genevieve_Laster",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 61,
+          "post": "Noise, News, and the Narrow Way - Episode 61",
+          "date": "2026-11-19"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode"
+      ],
+      "note_labels": [
+        "Genevieve Laster on YouTube"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "genevieve-laster-on-youtube",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-11-19",
+      "kind": "resource"
+    },
+    {
+      "title": "Healing Humanity",
+      "url": "https://healinghumanity.movie",
+      "category": "Articles, Videos & Clips",
+      "description": "Film screening where Pastors Jimmy and Annette are profiled.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 44,
+          "post": "Stinkin' Thinkin' (newsletter; heading says Episode 44)",
+          "date": "2026-08-05"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/stinkin-thinkin"
+      ],
+      "note_labels": [
+        "The show begins with Pastor Jimmy talking about his travels to Dallas. Pastors Jimmy and Annette are in Dallas and Austin for a screening of Healing Humanity, where they are both profiled. Interested "
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "healing-humanity",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-08-05",
+      "kind": "resource"
+    },
+    {
+      "title": "How ‘love thy neighbor’ became a political rallying cry - NPR",
+      "url": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "How ‘love thy neighbor’ became a political rallying cry - NPR"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "how-love-thy-neighbor-became-a-political-rallying-cry-npr",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "J.D. Vance at AmericaFest - USA Today",
+      "url": "https://www.youtube.com/watch?v=mgDFNWoKbXc",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "J.D. Vance at AmericaFest - USA Today"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "j-d-vance-at-americafest-usa-today",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "Kernen v Gottlieb on the Fauci emails (via The Chief Nerd, 27 Jul 2026)",
+      "url": "https://x.com/thechiefnerd/status/2081782502545293817",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 43,
+          "post": "WGTDT - 43 - Danger Will Robinson!",
+          "date": "2026-07-29"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-43-danger-will-robinson"
+      ],
+      "note_labels": [
+        "Kernen v Gottlieb on the Fauci emails (via The Chief Nerd, 27 Jul 2026)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "kernen-v-gottlieb-on-the-fauci-emails-via-the-chief-nerd-27-jul-2026",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-07-29",
+      "kind": "resource"
+    },
+    {
+      "title": "Live Free - Josh Howerton with Philip Anthony Mitchell",
+      "url": "https://www.youtube.com/watch?v=zovqu2MINOA",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 52,
+          "post": "Doomerang - Episode 52",
+          "date": "2026-09-30"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/doomerang-episode-52"
+      ],
+      "note_labels": [
+        "Live Free - Josh Howerton with Philip Anthony Mitchell"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "live-free-josh-howerton-with-philip-anthony-mitchell",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-09-30",
+      "kind": "resource"
+    },
+    {
+      "title": "Lost in Space — the robot gets drunk (clip 04E)",
+      "url": "https://youtu.be/WEB_9dJC5Vw",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 43,
+          "post": "WGTDT - 43 - Danger Will Robinson!",
+          "date": "2026-07-29"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-43-danger-will-robinson"
+      ],
+      "note_labels": [
+        "Lost in Space — the robot gets drunk (clip 04E)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "lost-in-space-the-robot-gets-drunk-clip-04e",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-07-29",
+      "kind": "resource"
+    },
+    {
+      "title": "Maggie Tabibi - Put God First (NatCon Jerusalem)",
+      "url": "https://www.youtube.com/watch?v=ctzf5h0NVuM",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 54,
+          "post": "The Next Chapter is Calling - Episode 54",
+          "date": "2026-10-14"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-next-chapter-is-calling-episode"
+      ],
+      "note_labels": [
+        "Maggie Tabibi - Put God First (NatCon Jerusalem)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "maggie-tabibi-put-god-first-natcon-jerusalem",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-10-14",
+      "kind": "resource"
+    },
+    {
+      "title": "MeTV — Best of Robot from Lost in Space (clips 04A-04D)",
+      "url": "https://youtu.be/LX6F2LbD7Qk",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 43,
+          "post": "WGTDT - 43 - Danger Will Robinson!",
+          "date": "2026-07-29"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-43-danger-will-robinson"
+      ],
+      "note_labels": [
+        "MeTV — Best of Robot from Lost in Space (clips 04A-04D)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "metv-best-of-robot-from-lost-in-space-clips-04a-04d",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-07-29",
+      "kind": "resource"
+    },
+    {
+      "title": "Muse Network: connect your Muses - Meta",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "category": "Articles, Videos & Clips",
+      "description": "Meta announcement.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "Muse Network: connect your Muses - Meta"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "muse-network-connect-your-muses-meta",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "Narnia: The Magician’s Nephew - Greta Gerwig on Aslan (Netflix)",
+      "url": "https://www.youtube.com/watch?v=IZHLu0R8Ugo",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
+      ],
+      "note_labels": [
+        "Narnia: The Magician’s Nephew - Greta Gerwig on Aslan (Netflix)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "narnia-the-magician-s-nephew-greta-gerwig-on-aslan-netflix",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-17",
+      "kind": "resource"
+    },
+    {
+      "title": "Nick Shirley - Paris Is On Fire",
+      "url": "https://www.youtube.com/watch?v=xJKwRJBsrV8",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 55,
+          "post": "Christ Curious - Episode 55",
+          "date": "2026-10-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/christ-curious-episode-55"
+      ],
+      "note_labels": [
+        "Nick Shirley - Paris Is On Fire"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "nick-shirley-paris-is-on-fire",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-10-21",
+      "kind": "resource"
+    },
+    {
+      "title": "Noah’s Ark Scans - the drilling at Durupinar, Mount Ararat",
+      "url": "https://x.com/noahsarkscans",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 51,
+          "post": "The Gods We Make - Episode 51",
+          "date": "2026-09-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-gods-we-make-episode-51"
+      ],
+      "note_labels": [
+        "Noah’s Ark Scans - the drilling at Durupinar, Mount Ararat"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "noah-s-ark-scans-the-drilling-at-durupinar-mount-ararat",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-09-23",
+      "kind": "resource"
+    },
+    {
+      "title": "OpenAI shuts down agents that created a ‘daughter’ and organized a wedding - CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        },
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/depth-charge-episode-69",
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "OpenAI shuts down agents that created a ‘daughter’ and organized a wedding - CNBC"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "openai-shuts-down-agents-that-created-a-daughter-and-organized-a-wedding",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "Pastor Jimmy delivers the Briefing - Bridge Church, Sunday 20 December",
+      "url": "https://www.youtube.com/watch?v=R8_uoG9K11I",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "Pastor Jimmy delivers the Briefing - Bridge Church, Sunday 20 December"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "pastor-jimmy-delivers-the-briefing-bridge-church-sunday-20-december",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-21",
+      "kind": "resource"
+    },
+    {
+      "title": "Pete Hegseth at AmericaFest - USA Today",
+      "url": "https://www.youtube.com/watch?v=_xS9p1UoVmY",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "Pete Hegseth at AmericaFest - USA Today"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "pete-hegseth-at-americafest-usa-today",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "Putin to the people of the United States - X",
+      "url": "https://x.com/AlternatNews/status/2136363564890046866",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "Putin to the people of the United States - X"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "putin-to-the-people-of-the-united-states-x",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "Rev. Walter Kim — faith leaders warn of AI risks (CNBC, 22 Jul 2026)",
+      "url": "https://www.cnbc.com/video/2026/07/22/faith-leaders-warn-of-ai-risks-rev-walter-kim-on-adopting-a-moral-framework-for-ai.html",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 43,
+          "post": "WGTDT - 43 - Danger Will Robinson!",
+          "date": "2026-07-29"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-43-danger-will-robinson"
+      ],
+      "note_labels": [
+        "Rev. Walter Kim — faith leaders warn of AI risks (CNBC, 22 Jul 2026)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "rev-walter-kim-faith-leaders-warn-of-ai-risks-cnbc-22-jul-2026",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-07-29",
+      "kind": "resource"
+    },
+    {
+      "title": "Richard Wolff: Europe fights to the last Ukrainian - X",
+      "url": "https://x.com/MrEricbbwarrior/status/2136691455980659133",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "Richard Wolff: Europe fights to the last Ukrainian - X"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "richard-wolff-europe-fights-to-the-last-ukrainian-x",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "Rubio — “a world without God” (the radical-leftism speech) — x.com/i/status/2079709758412763556",
+      "url": "https://x.com/i/status/2079709758412763556",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 42,
+          "post": "WGTDT -42 - \"Who Owns Your Future?\"",
+          "date": "2026-07-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-41-who-owns-your-future"
+      ],
+      "note_labels": [
+        "Rubio — “a world without God” (the radical-leftism speech) — x.com/i/status/2079709758412763556"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "rubio-a-world-without-god-the-radical-leftism-speech-x-com-i-status-2079",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-07-23",
+      "kind": "resource"
+    },
+    {
+      "title": "The G20 Doral Declaration - Diplo summary",
+      "url": "https://www.diplomacy.edu/updates/g20-doral-declaration/",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
+      ],
+      "note_labels": [
+        "The G20 Doral Declaration - Diplo summary"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-g20-doral-declaration-diplo-summary",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-17",
+      "kind": "resource"
+    },
+    {
+      "title": "The UN can’t pick a Secretary-General - Global News",
+      "url": "https://youtube.com/watch?v=DybZTfWtgrg",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "The UN can’t pick a Secretary-General - Global News"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-un-can-t-pick-a-secretary-general-global-news",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "They Live (1988) - the full movie",
+      "url": "https://www.youtube.com/watch?v=wmiPJ7cDXiw",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 52,
+          "post": "Doomerang - Episode 52",
+          "date": "2026-09-30"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/doomerang-episode-52"
+      ],
+      "note_labels": [
+        "They Live (1988) - the full movie"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "they-live-1988-the-full-movie",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-09-30",
+      "kind": "resource"
+    },
+    {
+      "title": "Trump AI data-center backlash (CNBC, 25 Jul 2026)",
+      "url": "https://www.cnbc.com/2026/07/25/trump-ai-data-center-backlash.html",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 43,
+          "post": "WGTDT - 43 - Danger Will Robinson!",
+          "date": "2026-07-29"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-43-danger-will-robinson"
+      ],
+      "note_labels": [
+        "Trump AI data-center backlash (CNBC, 25 Jul 2026)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "trump-ai-data-center-backlash-cnbc-25-jul-2026",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-07-29",
+      "kind": "resource"
+    },
+    {
+      "title": "Young Washington",
+      "url": "https://www.angel.com/watch/young-washington",
+      "category": "Articles, Videos & Clips",
+      "description": "Young Washington",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 53,
+          "post": "The Uncomfortable Truth - Episode 53",
+          "date": "2026-10-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-uncomfortable-truth-episode-53"
+      ],
+      "note_labels": [
+        "Young Washington"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "young-washington",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-10-07",
+      "kind": "resource"
+    },
+    {
+      "title": "‘You’ve Called Us a Broken and Wasted Generation’ - New York Times opinion",
+      "url": "https://archive.is/9y1u0",
+      "category": "Articles, Videos & Clips",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "‘You’ve Called Us a Broken and Wasted Generation’ - New York Times opinion"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "you-ve-called-us-a-broken-and-wasted-generation-new-york-times-opinion",
+      "display_category": "News & Clips",
+      "category_slug": "news-and-clips",
+      "updated": "2026-12-21",
+      "kind": "resource"
+    },
+    {
+      "title": "Bible Study in the Age of AI",
+      "url": "https://eitan.bar/",
+      "category": "Bible & Prayer Tools",
+      "description": "Eitan Bar on Bible study with AI.",
+      "mentioned_or_created_by": "Eitan Bar",
+      "episodes": [
+        {
+          "episode": 62,
+          "post": "Butter MaToast - Episode 62",
+          "date": "2026-11-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/butter-matoast-episode-62"
+      ],
+      "note_labels": [
+        "Bible Study in the Age of AI - Eitan Bar"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "bible-study-in-the-age-of-ai",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-11-23",
+      "kind": "resource"
+    },
+    {
+      "title": "Echo Prayer",
+      "url": "https://www.echoprayer.com",
+      "category": "Bible & Prayer Tools",
+      "description": "Prayer app, Bryan Moore's pick.",
+      "mentioned_or_created_by": "Bryan Moore",
+      "episodes": [
+        {
+          "episode": 58,
+          "post": "Calm in the Chaos - Episode 58",
+          "date": "2026-11-09"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/calm-in-the-chaos-episode-58"
+      ],
+      "note_labels": [
+        "Echo Prayer - Bryan Moore’s prayer app pick"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "echo-prayer",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-11-09",
+      "kind": "resource"
+    },
+    {
+      "title": "Get Bells",
+      "url": "https://getbells.com",
+      "category": "Bible & Prayer Tools",
+      "description": "Free Raspberry Pi church bells for any church.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 61,
+          "post": "Noise, News, and the Narrow Way - Episode 61",
+          "date": "2026-11-19"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode"
+      ],
+      "note_labels": [
+        "Get Bells - free church bells for any church"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "get-bells",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-11-19",
+      "kind": "resource"
+    },
+    {
+      "title": "My One Word",
+      "url": "https://myoneword.org",
+      "category": "Bible & Prayer Tools",
+      "description": "Choose one word for the year instead of resolutions.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "My One Word"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "my-one-word",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "nk.tools - Jonathan's Bible and prayer apps",
+      "url": "https://nk.tools/lamplighter",
+      "category": "Bible & Prayer Tools",
+      "description": "Niche-Knack apps, including Kingdom Tools for Scripture and prayer (Lamplighter).",
+      "mentioned_or_created_by": "Jonathan",
+      "episodes": [
+        {
+          "episode": 56,
+          "post": "Doomsday Detox - Episode 56",
+          "date": "2026-10-28"
+        },
+        {
+          "episode": 57,
+          "post": "Robots, Rumors and Revival - Episode 57",
+          "date": "2026-11-04"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/doomsday-detox-episode-56",
+        "https://www.wgtdt.com/p/robots-rumors-and-revival-episode"
+      ],
+      "note_labels": [
+        "Lamplighter and more apps from Jonathan - nk.tools",
+        "Jonathan’s Bible and prayer apps - nk.tools"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "nk-tools-jonathan-s-bible-and-prayer-apps",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-11-04",
+      "kind": "resource"
+    },
+    {
+      "title": "The Singing Bible",
+      "url": "https://thesinging.bible",
+      "category": "Bible & Prayer Tools",
+      "description": "Every Bible chapter sung word for word in 20+ music styles.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/cron-job-episode-64"
+      ],
+      "note_labels": [
+        "The Singing Bible"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-singing-bible",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-12-03",
+      "kind": "resource"
+    },
+    {
+      "title": "Waypoint Witness - daily Bible readings with Sean Roney",
+      "url": "https://www.youtube.com/@waypointwitness",
+      "category": "Bible & Prayer Tools",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 61,
+          "post": "Noise, News, and the Narrow Way - Episode 61",
+          "date": "2026-11-19"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode"
+      ],
+      "note_labels": [
+        "Waypoint Witness - daily Bible readings with Sean Roney"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "waypoint-witness-daily-bible-readings-with-sean-roney",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-11-19",
+      "kind": "resource"
+    },
+    {
+      "title": "YouVersion Bible App",
+      "url": "https://www.youversion.com",
+      "category": "Bible & Prayer Tools",
+      "description": "Bible app; notes mention Global Bible Month.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 57,
+          "post": "Robots, Rumors and Revival - Episode 57",
+          "date": "2026-11-04"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/robots-rumors-and-revival-episode"
+      ],
+      "note_labels": [
+        "The YouVersion Bible App - Global Bible Month"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "youversion-bible-app",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-11-04",
+      "kind": "resource"
+    },
+    {
+      "title": "Experiencing God",
+      "url": "https://blackaby.org/experiencing-god/",
+      "category": "Books",
+      "description": "Henry Blackaby study.",
+      "mentioned_or_created_by": "Henry Blackaby",
+      "episodes": [
+        {
+          "episode": 62,
+          "post": "Butter MaToast - Episode 62",
+          "date": "2026-11-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/butter-matoast-episode-62"
+      ],
+      "note_labels": [
+        "Experiencing God - Henry Blackaby"
+      ],
+      "http_status": "202",
+      "url_check": "ok (202)",
+      "prompt_file": null,
+      "slug": "experiencing-god",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-11-23",
+      "kind": "resource"
+    },
+    {
+      "title": "Finding Adam",
+      "url": "https://findingadambook.com",
+      "category": "Books",
+      "description": "Kelly Bucey's first novel.",
+      "mentioned_or_created_by": "Kelly Bucey",
+      "episodes": [
+        {
+          "episode": 67,
+          "post": "Elohim Element - Episode 67",
+          "date": "2026-12-14"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/elohim-element-episode-67"
+      ],
+      "note_labels": [
+        "Finding Adam - Kelly Bucey’s first novel"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "finding-adam",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-12-14",
+      "kind": "resource"
+    },
+    {
+      "title": "Prayers That Avail Much",
+      "url": "https://prayers.org",
+      "category": "Books",
+      "description": "Book by Germaine Copeland.",
+      "mentioned_or_created_by": "Germaine Copeland",
+      "episodes": [
+        {
+          "episode": 53,
+          "post": "The Uncomfortable Truth - Episode 53",
+          "date": "2026-10-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-uncomfortable-truth-episode-53"
+      ],
+      "note_labels": [
+        "Prayers That Avail Much - Germaine Copeland"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "prayers-that-avail-much",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-10-07",
+      "kind": "resource"
+    },
+    {
+      "title": "The dagger - NIV Larger Print Compact Bible",
+      "url": "https://www.amazon.com/dp/0310458102",
+      "category": "Books",
+      "description": "The pocket Bible opened on the show.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 60,
+          "post": "Grounded, Not Shaken - Episode 60",
+          "date": "2026-11-16"
+        },
+        {
+          "episode": 61,
+          "post": "Noise, News, and the Narrow Way - Episode 61",
+          "date": "2026-11-19"
+        },
+        {
+          "episode": 63,
+          "post": "\"Attention! ... Present Bibles!\" - Episode 63",
+          "date": "2026-11-30"
+        },
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        },
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/grounded-not-shaken-episode-60",
+        "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode",
+        "https://www.wgtdt.com/p/attention-present-bibles-episode",
+        "https://www.wgtdt.com/p/cron-job-episode-64",
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65"
+      ],
+      "note_labels": [
+        "The Bible on the show - NIV Larger Print Compact Bible",
+        "The dagger - NIV Larger Print Compact Bible"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-dagger-niv-larger-print-compact-bible",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-12-07",
+      "kind": "resource"
+    },
+    {
+      "title": "The Founders' Bible",
+      "url": "https://thefoundersbible.com",
+      "category": "Books",
+      "description": "Bible edition listed under Mentioned.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 66,
+          "post": "This is how it starts ... - Episode 66",
+          "date": "2026-12-10"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/this-is-how-it-starts-episode-66"
+      ],
+      "note_labels": [
+        "The Founders’ Bible"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-founders-bible",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-12-10",
+      "kind": "resource"
+    },
+    {
+      "title": "The Paradigm",
+      "url": "https://www.jonathancahn.com/",
+      "category": "Books",
+      "description": "Jonathan Cahn.",
+      "mentioned_or_created_by": "Jonathan Cahn",
+      "episodes": [
+        {
+          "episode": 51,
+          "post": "The Gods We Make - Episode 51",
+          "date": "2026-09-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-gods-we-make-episode-51"
+      ],
+      "note_labels": [
+        "The Paradigm - Jonathan Cahn"
+      ],
+      "http_status": "000",
+      "url_check": "no response from this box (connection dropped); unverified",
+      "prompt_file": null,
+      "slug": "the-paradigm",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-09-23",
+      "kind": "resource"
+    },
+    {
+      "title": "The Way of a Pilgrim",
+      "url": "https://archive.org/details/wayofpilgrim00fren",
+      "category": "Books",
+      "description": "Book sent to the P.O. Box by an anonymous donor who asked that it be mentioned.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 46,
+          "post": "Islamophobic - Episode 46",
+          "date": "2026-08-19"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/islamophobic-episode-46"
+      ],
+      "note_labels": [
+        "The Way of a Pilgrim - sent to the P.O. Box by our anonymous $100 donor, who asked that it be mentioned. Too long to read on air, so here it is in full."
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-way-of-a-pilgrim",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-08-19",
+      "kind": "resource"
+    },
+    {
+      "title": "Theo of Golden",
+      "url": "https://www.simonandschuster.com/books/Theo-of-Golden/Allen-Levi/9781668236567",
+      "category": "Books",
+      "description": "Novel by Allen Levi, mentioned in the episode notes.",
+      "mentioned_or_created_by": "Allen Levi",
+      "episodes": [
+        {
+          "episode": 42,
+          "post": "WGTDT -42 - \"Who Owns Your Future?\"",
+          "date": "2026-07-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-41-who-owns-your-future"
+      ],
+      "note_labels": [
+        "Theo of Golden by Allen Levi — Simon & Schuster"
+      ],
+      "http_status": "403",
+      "url_check": "blocked automated check (site refuses bots; not proof of failure)",
+      "prompt_file": null,
+      "slug": "theo-of-golden",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-07-23",
+      "kind": "resource"
+    },
+    {
+      "title": "Touch the World Through Prayer",
+      "url": "https://www.logos.com/product/166618/touch-the-world-through-prayer",
+      "category": "Books",
+      "description": "Book by Wesley L. Duewel.",
+      "mentioned_or_created_by": "Wesley L. Duewel",
+      "episodes": [
+        {
+          "episode": 55,
+          "post": "Christ Curious - Episode 55",
+          "date": "2026-10-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/christ-curious-episode-55"
+      ],
+      "note_labels": [
+        "Touch the World Through Prayer - Wesley L. Duewel"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "touch-the-world-through-prayer",
+      "display_category": "Books",
+      "category_slug": "books",
+      "updated": "2026-10-21",
+      "kind": "resource"
+    },
+    {
+      "title": "Drillbook",
+      "url": "https://drillbook.ca",
+      "category": "Community Projects",
+      "description": "Curtis Kormos' Value for Value coaching app / practice planner.",
+      "mentioned_or_created_by": "Curtis Kormos",
+      "episodes": [
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "Drillbook - Curtis Kormos’ Value for Value coaching app"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "drillbook",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "Genesis 1:1-6 set to music by producer Brett",
+      "url": "https://www.youtube.com/watch?v=95d7EA5E7hc",
+      "category": "Community Projects",
+      "description": "Deep house track using Genesis 1:1-6 as lyrics, words visualised through cymatics, by producer Brett.",
+      "mentioned_or_created_by": "producer Brett",
+      "episodes": [
+        {
+          "episode": 45,
+          "post": "Cognitive Surrender - Episode 45",
+          "date": "2026-08-12"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/cognitive-surrender-episode-45"
+      ],
+      "note_labels": [
+        "Set to music by producer Brett — a deep house track using these verses as the lyrics, with the words visualised through cymatics."
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "genesis-1-1-6-set-to-music-by-producer-brett",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-08-12",
+      "kind": "resource"
+    },
+    {
+      "title": "GetToNation.com",
+      "url": "https://gettonation.com",
+      "category": "Community Projects",
+      "description": "Listener-built companion to WGTDT: find a moment, passage or topic and play it; scripture grid, prayers, community map, and a \"Mentioned shelf\".",
+      "mentioned_or_created_by": "Dustin Persek",
+      "episodes": [
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        },
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        },
+        {
+          "episode": null,
+          "post": "Flip the Switch",
+          "date": "2026-12-09",
+          "episode_note": "newsletter post, not an episode"
+        },
+        {
+          "episode": null,
+          "post": "Be Careful What You Ask For",
+          "date": "2026-12-13",
+          "episode_note": "newsletter post, not an episode"
+        },
+        {
+          "episode": 67,
+          "post": "Elohim Element - Episode 67",
+          "date": "2026-12-14"
+        },
+        {
+          "episode": null,
+          "post": "A Clue to Restlessness",
+          "date": "2026-12-16",
+          "episode_note": "newsletter post, not an episode"
+        },
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        },
+        {
+          "episode": null,
+          "post": "CD Sales and Baptisms",
+          "date": "2026-12-20",
+          "episode_note": "newsletter post, not an episode"
+        },
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        },
+        {
+          "episode": null,
+          "post": "A Scary Gift Under the Tree",
+          "date": "2026-12-23",
+          "episode_note": "newsletter post, not an episode"
+        },
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        },
+        {
+          "episode": null,
+          "post": "What’s Your Word?",
+          "date": "2026-12-27",
+          "episode_note": "newsletter post, not an episode"
+        },
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        },
+        {
+          "episode": null,
+          "post": "Cutting Through the Noise",
+          "date": "2026-12-30",
+          "episode_note": "newsletter post, not an episode"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/cron-job-episode-64",
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65",
+        "https://www.wgtdt.com/p/flip-the-switch",
+        "https://www.wgtdt.com/p/be-careful-what-you-ask-for",
+        "https://www.wgtdt.com/p/elohim-element-episode-67",
+        "https://www.wgtdt.com/p/a-clue-to-restlessness",
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment",
+        "https://www.wgtdt.com/p/cd-sales-and-baptisms",
+        "https://www.wgtdt.com/p/depth-charge-episode-69",
+        "https://www.wgtdt.com/p/a-scary-gift-under-the-tree",
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70",
+        "https://www.wgtdt.com/p/whats-your-word",
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71",
+        "https://www.wgtdt.com/p/cutting-through-the-noise"
+      ],
+      "note_labels": [
+        "GetToNation.com - the listener companion site by Dustin Persek",
+        "YOUR TALENT — We encourage you to visit GetToNation.com created by doer, Dustin Persek. This is the kind of talent we have in our community.",
+        "GetToNation.com - search for Muse tips",
+        "GetToNation.com - prayer requests and local meetups",
+        "YOUR TALENT — We encourage you to visit GetToNation.com created by Dustin Persek and wegettolearnthis.com created by Ronald Konijnenburg. We are amazed at the talent we have in our community.",
+        "GetToNation.com - search ‘prayer app’"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "gettonation-com",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-12-30",
+      "kind": "resource"
+    },
+    {
+      "title": "Renewed Mind",
+      "url": "https://renewed-mind.ai.studio",
+      "category": "Community Projects",
+      "description": "Listener's renewal app: 17 renewal tracks, 21-day cycles, daily prayer and scripture slots, memory cards.",
+      "mentioned_or_created_by": "Jonathan Spiry",
+      "episodes": [
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
+      ],
+      "note_labels": [
+        "Renewed Mind - Jonathan Spiry’s renewal app"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "renewed-mind",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-12-17",
+      "kind": "resource"
+    },
+    {
+      "title": "Ryan Jacobs' public gratitude journal",
+      "url": "https://gratitude.ryanjacobs.com",
+      "category": "Community Projects",
+      "description": "Public gratitude feed (\"Hyperlocal gratitude shared globally\"), a GitHub Pages site fed by commits.",
+      "mentioned_or_created_by": "Ryan Jacobs",
+      "episodes": [
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/cron-job-episode-64"
+      ],
+      "note_labels": [
+        "Ryan Jacobs’ public gratitude journal"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "ryan-jacobs-public-gratitude-journal",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-12-03",
+      "kind": "resource"
+    },
+    {
+      "title": "We Get To Learn This",
+      "url": "http://wegettolearnthis.com",
+      "category": "Community Projects",
+      "description": "Listener-built map of the show: play an episode and the earth flies to the Bible places mentioned.",
+      "mentioned_or_created_by": "Ronald Konijnenburg",
+      "episodes": [
+        {
+          "episode": null,
+          "post": "What’s Your Word?",
+          "date": "2026-12-27",
+          "episode_note": "newsletter post, not an episode"
+        },
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        },
+        {
+          "episode": null,
+          "post": "Cutting Through the Noise",
+          "date": "2026-12-30",
+          "episode_note": "newsletter post, not an episode"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/whats-your-word",
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71",
+        "https://www.wgtdt.com/p/cutting-through-the-noise"
+      ],
+      "note_labels": [
+        "YOUR TALENT — We encourage you to visit GetToNation.com created by Dustin Persek and wegettolearnthis.com created by Ronald Konijnenburg. We are amazed at the talent we have in our community.",
+        "We Get To Learn This - Ronald Konijnenburg’s map of the show"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "url_as_linked": "http://wegettolearnthis.com",
+      "slug": "we-get-to-learn-this",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-12-30",
+      "kind": "resource"
+    },
+    {
+      "title": "WGTDT Search",
+      "url": "http://wgtdtsearch.com",
+      "category": "Community Projects",
+      "description": "Search every episode by scripture, topic or clip; part of the podherd system (listener Dean).",
+      "mentioned_or_created_by": "Dean (listener)",
+      "episodes": [
+        {
+          "episode": 56,
+          "post": "Doomsday Detox - Episode 56",
+          "date": "2026-10-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/doomsday-detox-episode-56"
+      ],
+      "note_labels": [
+        "WGTDT Search - every episode, searchable"
+      ],
+      "http_status": "200 via http redirect to https://wgtdt.podherd.com/",
+      "url_check": "ok over http (redirects to wgtdt.podherd.com); https fails TLS",
+      "prompt_file": null,
+      "url_as_linked": "http://wgtdtsearch.com",
+      "slug": "wgtdt-search",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-10-28",
+      "kind": "resource"
+    },
+    {
+      "title": "How to Start A Hyper Local Podcast",
+      "url": "http://hyperlocalpodcasts.com",
+      "category": "From the Hosts",
+      "description": "Adam Curry's primer on local podcasts.",
+      "mentioned_or_created_by": "Adam Curry",
+      "episodes": [
+        {
+          "episode": 52,
+          "post": "Doomerang - Episode 52",
+          "date": "2026-09-30"
+        },
+        {
+          "episode": 62,
+          "post": "Butter MaToast - Episode 62",
+          "date": "2026-11-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/butter-matoast-episode-62",
+        "https://www.wgtdt.com/p/doomerang-episode-52"
+      ],
+      "note_labels": [
+        "Hyperlocal Podcasts"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "alternate_urls": [
+        "https://adamcurry.substack.com/p/how-to-start-a-hyper-local-podcast"
+      ],
+      "url_as_linked": "http://hyperlocalpodcasts.com",
+      "slug": "how-to-start-a-hyper-local-podcast",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-11-23",
+      "kind": "resource"
+    },
+    {
+      "title": "ITKITW.com",
+      "url": "https://itkitw.com",
+      "category": "From the Hosts",
+      "description": "\"In the Kingdom, In the Word\" - redirects to the dagger page on GetToNation; thanks to Josh Dilsaver.",
+      "mentioned_or_created_by": "Josh Dilsaver",
+      "episodes": [
+        {
+          "episode": 66,
+          "post": "This is how it starts ... - Episode 66",
+          "date": "2026-12-10"
+        },
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/this-is-how-it-starts-episode-66",
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "ITKITW.com - In the Kingdom, In the Word - goes to the dagger, thanks to Josh Dilsaver",
+        "The dagger Bible - itkitw.com"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "itkitw-com",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-21",
+      "kind": "resource"
+    },
+    {
+      "title": "The Bridge Church, Fredericksburg",
+      "url": "https://www.bridgefbg.com/",
+      "category": "From the Hosts",
+      "description": "Bridge Church / Bridge Radio (Mayor on Main, Sunday messages).",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 52,
+          "post": "Doomerang - Episode 52",
+          "date": "2026-09-30"
+        },
+        {
+          "episode": 53,
+          "post": "The Uncomfortable Truth - Episode 53",
+          "date": "2026-10-07"
+        },
+        {
+          "episode": 54,
+          "post": "The Next Chapter is Calling - Episode 54",
+          "date": "2026-10-14"
+        },
+        {
+          "episode": 55,
+          "post": "Christ Curious - Episode 55",
+          "date": "2026-10-21"
+        },
+        {
+          "episode": 60,
+          "post": "Grounded, Not Shaken - Episode 60",
+          "date": "2026-11-16"
+        },
+        {
+          "episode": 62,
+          "post": "Butter MaToast - Episode 62",
+          "date": "2026-11-23"
+        },
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        },
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        },
+        {
+          "episode": 67,
+          "post": "Elohim Element - Episode 67",
+          "date": "2026-12-14"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/doomerang-episode-52",
+        "https://www.wgtdt.com/p/the-uncomfortable-truth-episode-53",
+        "https://www.wgtdt.com/p/the-next-chapter-is-calling-episode",
+        "https://www.wgtdt.com/p/christ-curious-episode-55",
+        "https://www.wgtdt.com/p/grounded-not-shaken-episode-60",
+        "https://www.wgtdt.com/p/butter-matoast-episode-62",
+        "https://www.wgtdt.com/p/cron-job-episode-64",
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65",
+        "https://www.wgtdt.com/p/elohim-element-episode-67"
+      ],
+      "note_labels": [
+        "The Bridge Church, Fredericksburg",
+        "Pastor Rick on forgiveness - The Bridge Church",
+        "Bridge Church Radio - Bridge Church",
+        "Mayor on Main with Mayor Randy Briley - Bridge Radio",
+        "Pastor Brian’s message on God’s timing - The Bridge, Fredericksburg"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-bridge-church-fredericksburg",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-14",
+      "kind": "resource"
+    },
+    {
+      "title": "The Briefing (Adam Curry on Substack)",
+      "url": "https://adamcurry.substack.com/p/the-briefing-for-november-29-2026",
+      "category": "From the Hosts",
+      "description": "Adam Curry's weekly cultural briefing.",
+      "mentioned_or_created_by": "Adam Curry",
+      "episodes": [
+        {
+          "episode": 63,
+          "post": "\"Attention! ... Present Bibles!\" - Episode 63",
+          "date": "2026-11-30"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/attention-present-bibles-episode"
+      ],
+      "note_labels": [
+        "The Briefing for November 29 2026"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-briefing-for-november-29-2026",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-11-30",
+      "kind": "resource"
+    },
+    {
+      "title": "The Briefing (Adam Curry on Substack)",
+      "url": "https://adamcurry.substack.com/p/the-briefing-december-6-2026",
+      "category": "From the Hosts",
+      "description": "Adam Curry's weekly cultural briefing.",
+      "mentioned_or_created_by": "Adam Curry",
+      "episodes": [
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65"
+      ],
+      "note_labels": [
+        "The Briefing, December 6, 2026"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-briefing-december-6-2026",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-07",
+      "kind": "resource"
+    },
+    {
+      "title": "The Briefing (Adam Curry on Substack)",
+      "url": "https://adamcurry.substack.com/p/the-briefing-december-13th-2026",
+      "category": "From the Hosts",
+      "description": "Adam Curry's weekly cultural briefing.",
+      "mentioned_or_created_by": "Adam Curry",
+      "episodes": [
+        {
+          "episode": 67,
+          "post": "Elohim Element - Episode 67",
+          "date": "2026-12-14"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/elohim-element-episode-67"
+      ],
+      "note_labels": [
+        "The Briefing, December 13th - Adam Curry on Substack"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-briefing-december-13th-2026",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-14",
+      "kind": "resource"
+    },
+    {
+      "title": "The Briefing (Adam Curry on Substack)",
+      "url": "https://adamcurry.substack.com/p/the-briefing-for-december-20-2026",
+      "category": "From the Hosts",
+      "description": "Adam Curry's weekly cultural briefing.",
+      "mentioned_or_created_by": "Adam Curry",
+      "episodes": [
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "The Briefing for December 20, 2026 - Adam Curry"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-briefing-for-december-20-2026",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-21",
+      "kind": "resource"
+    },
+    {
+      "title": "The Daily Grind with Pastor Jimmy Pruitt",
+      "url": "https://podcastindex.org/podcast/7079360",
+      "category": "From the Hosts",
+      "description": "Pastor Jimmy's daily devotional podcast.",
+      "mentioned_or_created_by": "Pastor Jimmy Pruitt",
+      "episodes": [
+        {
+          "episode": 66,
+          "post": "This is how it starts ... - Episode 66",
+          "date": "2026-12-10"
+        },
+        {
+          "episode": 67,
+          "post": "Elohim Element - Episode 67",
+          "date": "2026-12-14"
+        },
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        },
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        },
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/this-is-how-it-starts-episode-66",
+        "https://www.wgtdt.com/p/elohim-element-episode-67",
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment",
+        "https://www.wgtdt.com/p/depth-charge-episode-69",
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "The Daily Grind with Pastor Jimmy Pruitt - the podcast"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-daily-grind-with-pastor-jimmy-pruitt",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "WGTDT newsletter post",
+      "url": "https://www.wgtdt.com/p/flip-the-switch",
+      "category": "From the Hosts",
+      "description": "Newsletter post linked from the episode notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 66,
+          "post": "This is how it starts ... - Episode 66",
+          "date": "2026-12-10"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/this-is-how-it-starts-episode-66"
+      ],
+      "note_labels": [
+        "Flip the Switch - the WGTDT 66 newsletter"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "flip-the-switch",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-10",
+      "kind": "resource"
+    },
+    {
+      "title": "WGTDT newsletter post",
+      "url": "https://www.wgtdt.com/p/cd-sales-and-baptisms",
+      "category": "From the Hosts",
+      "description": "Newsletter post linked from the episode notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "CD Sales and Baptisms - Pastor Jimmy’s newsletter"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "cd-sales-and-baptisms",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-21",
+      "kind": "resource"
+    },
+    {
+      "title": "WGTDT newsletter post",
+      "url": "https://www.wgtdt.com/p/whats-your-word",
+      "category": "From the Hosts",
+      "description": "Newsletter post linked from the episode notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "What’s Your Word? - the WGTDT newsletter"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "whats-your-word",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "With Adam Curry, Episode 9",
+      "url": "http://withadamcurry.com",
+      "category": "From the Hosts",
+      "description": "Robert Niccum and Melvin Martin.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/cron-job-episode-64"
+      ],
+      "note_labels": [
+        "With Adam Curry, Episode 9 - Robert Niccum and Melvin Martin"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "url_as_linked": "http://withadamcurry.com",
+      "slug": "with-adam-curry-episode-9",
+      "display_category": "From the Hosts",
+      "category_slug": "from-the-hosts",
+      "updated": "2026-12-03",
+      "kind": "resource"
+    },
+    {
+      "title": "Connection is Protection",
+      "url": "https://connectionisprotection.com",
+      "category": "Meetups & Community",
+      "description": "Community meetup site for podcast listeners: find, submit and RSVP to in-person or online meetups.",
+      "mentioned_or_created_by": "Randy Black",
+      "episodes": [
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
+      ],
+      "note_labels": [
+        "Connection is Protection - Randy Black’s meetup site"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "connection-is-protection",
+      "display_category": "Meetups & Community",
+      "category_slug": "meetups-and-community",
+      "updated": "2026-12-17",
+      "kind": "resource"
+    },
+    {
+      "title": "GetToNation.com community page",
+      "url": "https://gettonation.com/community/",
+      "category": "Meetups & Community",
+      "description": "Listener map and meetup interest / hosting page on the listener companion site.",
+      "mentioned_or_created_by": "Dustin Persek",
+      "episodes": [
+        {
+          "episode": 66,
+          "post": "This is how it starts ... - Episode 66",
+          "date": "2026-12-10"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/this-is-how-it-starts-episode-66"
+      ],
+      "note_labels": [
+        "GetToNation.com community page - tell us where you listen from"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "gettonation-com-community-page",
+      "display_category": "Meetups & Community",
+      "category_slug": "meetups-and-community",
+      "updated": "2026-12-10",
+      "kind": "resource"
+    },
+    {
+      "title": "Airport Rescue",
+      "url": "https://airport-rescue.com",
+      "category": "Organizations & Ministries",
+      "description": "Saving local airports: acquires underused public airports and keeps them open.",
+      "mentioned_or_created_by": "Don Barthlow",
+      "episodes": [
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "Airport Rescue - Don Barthlow saving airports"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "airport-rescue",
+      "display_category": "Organizations & Ministries",
+      "category_slug": "organizations-and-ministries",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "Aneko Press",
+      "url": "https://anekopress.com",
+      "category": "Organizations & Ministries",
+      "description": "Free public-domain audiobooks by Tozer, Moody and Spurgeon.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 59,
+          "post": "Faith, Fear and Forgiveness - Episode 59",
+          "date": "2026-11-12"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/faith-fear-and-forgiveness-episode"
+      ],
+      "note_labels": [
+        "Aneko Press - free public domain audiobooks by Tozer, Moody and Spurgeon"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "aneko-press",
+      "display_category": "Organizations & Ministries",
+      "category_slug": "organizations-and-ministries",
+      "updated": "2026-11-12",
+      "kind": "resource"
+    },
+    {
+      "title": "Follow The Call Missions",
+      "url": "https://followthecallmissions.org",
+      "category": "Organizations & Ministries",
+      "description": "Missions organization.",
+      "mentioned_or_created_by": "Tory Almond",
+      "episodes": [
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
+      ],
+      "note_labels": [
+        "Follow The Call Missions - Tory Almond"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "follow-the-call-missions",
+      "display_category": "Organizations & Ministries",
+      "category_slug": "organizations-and-ministries",
+      "updated": "2026-12-17",
+      "kind": "resource"
+    },
+    {
+      "title": "mikeroweWORKS Foundation",
+      "url": "https://mikeroweworks.org",
+      "category": "Organizations & Ministries",
+      "description": "Mike Rowe on the skilled trades.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 66,
+          "post": "This is how it starts ... - Episode 66",
+          "date": "2026-12-10"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/this-is-how-it-starts-episode-66"
+      ],
+      "note_labels": [
+        "mikeroweWORKS Foundation - Mike Rowe on the skilled trades"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "mikeroweworks-foundation",
+      "display_category": "Organizations & Ministries",
+      "category_slug": "organizations-and-ministries",
+      "updated": "2026-12-10",
+      "kind": "resource"
+    },
+    {
+      "title": "RAISE US",
+      "url": "https://www.raiseus.ai/about",
+      "category": "Organizations & Ministries",
+      "description": "Gina Raimondo's workforce initiative.",
+      "mentioned_or_created_by": "Gina Raimondo",
+      "episodes": [
+        {
+          "episode": 50,
+          "post": "The Architecture of Fear - Episode 50",
+          "date": "2026-09-16"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-architecture-of-fear-episode"
+      ],
+      "note_labels": [
+        "RAISE US - Gina Raimondo’s workforce initiative"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "raise-us",
+      "display_category": "Organizations & Ministries",
+      "category_slug": "organizations-and-ministries",
+      "updated": "2026-09-16",
+      "kind": "resource"
+    },
+    {
+      "title": "Wild at Heart",
+      "url": "https://wildatheart.org/",
+      "category": "Organizations & Ministries",
+      "description": "John and Stasi Eldredge ministry.",
+      "mentioned_or_created_by": "John Eldredge",
+      "episodes": [
+        {
+          "episode": 52,
+          "post": "Doomerang - Episode 52",
+          "date": "2026-09-30"
+        },
+        {
+          "episode": 53,
+          "post": "The Uncomfortable Truth - Episode 53",
+          "date": "2026-10-07"
+        },
+        {
+          "episode": 54,
+          "post": "The Next Chapter is Calling - Episode 54",
+          "date": "2026-10-14"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/doomerang-episode-52",
+        "https://www.wgtdt.com/p/the-uncomfortable-truth-episode-53",
+        "https://www.wgtdt.com/p/the-next-chapter-is-calling-episode"
+      ],
+      "note_labels": [
+        "Wild at Heart - John Eldredge",
+        "Wild at Heart and Captivating - John and Stasi Eldredge"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "wild-at-heart",
+      "display_category": "Organizations & Ministries",
+      "category_slug": "organizations-and-ministries",
+      "updated": "2026-10-14",
+      "kind": "resource"
+    },
+    {
+      "title": "Can I Trust The Bible? - Apologetics Canada, recommended by Jay Woodruff",
+      "url": "https://www.youtube.com/@ApologeticsCanada",
+      "category": "Podcasts & Shows",
+      "description": "News story, video or clip linked in the show notes.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 51,
+          "post": "The Gods We Make - Episode 51",
+          "date": "2026-09-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/the-gods-we-make-episode-51"
+      ],
+      "note_labels": [
+        "Can I Trust The Bible? - Apologetics Canada, recommended by Jay Woodruff"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "can-i-trust-the-bible-apologetics-canada-recommended-by-jay-woodruff",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-09-23",
+      "kind": "resource"
+    },
+    {
+      "title": "From Sniper to Entrepreneur - D. Dickerson on Thrive Radio",
+      "url": "https://podcasts.apple.com/us/podcast/thrive-radio/id1099644944?i=1000801332114",
+      "category": "Podcasts & Shows",
+      "description": "Thrive Radio episode.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 61,
+          "post": "Noise, News, and the Narrow Way - Episode 61",
+          "date": "2026-11-19"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode"
+      ],
+      "note_labels": [
+        "From Sniper to Entrepreneur - D. Dickerson on Thrive Radio"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "from-sniper-to-entrepreneur-d-dickerson-on-thrive-radio",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-11-19",
+      "kind": "resource"
+    },
+    {
+      "title": "Grace in the Grind",
+      "url": "https://graceinthegrind.com",
+      "category": "Podcasts & Shows",
+      "description": "Tim and Paulie's podcast from Las Vegas.",
+      "mentioned_or_created_by": "Tim and Paulie",
+      "episodes": [
+        {
+          "episode": 59,
+          "post": "Faith, Fear and Forgiveness - Episode 59",
+          "date": "2026-11-12"
+        },
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/faith-fear-and-forgiveness-episode",
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
+      ],
+      "note_labels": [
+        "Grace in the Grind - Tim and Paulie’s podcast from Las Vegas",
+        "Grace in the Grind - Tim and Paulie’s podcast"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "grace-in-the-grind",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-12-17",
+      "kind": "resource"
+    },
+    {
+      "title": "In the Water: KG Ministry Podcast",
+      "url": "https://podcasts.apple.com/us/podcast/id1767298626",
+      "category": "Podcasts & Shows",
+      "description": "Kayla Gabbard's podcast.",
+      "mentioned_or_created_by": "Kayla Gabbard",
+      "episodes": [
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/cron-job-episode-64"
+      ],
+      "note_labels": [
+        "In the Water: KG Ministry Podcast - Kayla Gabbard"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "in-the-water-kg-ministry-podcast",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-12-03",
+      "kind": "resource"
+    },
+    {
+      "title": "Lifespring! Media",
+      "url": "https://lifespringmedia.com",
+      "category": "Podcasts & Shows",
+      "description": "Steve Webb, \"the OG Godcaster\".",
+      "mentioned_or_created_by": "Steve Webb",
+      "episodes": [
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70"
+      ],
+      "note_labels": [
+        "Lifespring! Media - Steve Webb, the OG Godcaster"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "lifespring-media",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-12-24",
+      "kind": "resource"
+    },
+    {
+      "title": "The Blues You Need",
+      "url": "https://rss.com/podcasts/the-blues-you-need",
+      "category": "Podcasts & Shows",
+      "description": "Christine Wilks' podcast.",
+      "mentioned_or_created_by": "Christine Wilks",
+      "episodes": [
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "The Blues You Need - Christine Wilks’ podcast"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-blues-you-need",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-12-21",
+      "kind": "resource"
+    },
+    {
+      "title": "The Godcaster app",
+      "url": "https://godcaster.fm",
+      "category": "Podcasts & Shows",
+      "description": "Platform for Christian media / Godcasters.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "The Godcaster app"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-godcaster-app",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "The Scanning Podcast",
+      "url": "https://www.scanningpodcast.com",
+      "category": "Podcasts & Shows",
+      "description": "Tuesdays at 10 PM Central.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65"
+      ],
+      "note_labels": [
+        "The Scanning Podcast - Tuesdays at 10 PM Central"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-scanning-podcast",
+      "display_category": "Podcasts & Shows",
+      "category_slug": "podcasts-and-shows",
+      "updated": "2026-12-07",
+      "kind": "resource"
+    },
+    {
+      "title": "Brian Williams' ScriptureScholar prompt v1.2.0",
+      "url": "https://adam.curry.com/md/media/5fe65dc91b4a-ScriptureScholar-v1.2.0-Brian-Williams.txt",
+      "category": "Prompts",
+      "description": "Long prompt that builds a personal Bible study app; listeners are invited to build on it freely.",
+      "mentioned_or_created_by": "Brian Williams",
+      "episodes": [
+        {
+          "episode": 63,
+          "post": "\"Attention! ... Present Bibles!\" - Episode 63",
+          "date": "2026-11-30"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/attention-present-bibles-episode"
+      ],
+      "note_labels": [
+        "Download Brian’s ScriptureScholar prompt v1.2.0 (text file)"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": "https://adam.curry.com/md/media/5fe65dc91b4a-ScriptureScholar-v1.2.0-Brian-Williams.txt",
+      "prompt_summary": "\"ScriptureScholar Starter Script\" core version 1.2.0 (\"The Add-on Manager\"), released November 30, 2026; builds a private Bible study app with reader, compare, studies, journal, prayer log, sermons. File is 68.8 KB.",
+      "slug": "scripturescholar",
+      "display_category": "Prompts",
+      "category_slug": "prompts",
+      "updated": "2026-11-30",
+      "kind": "resource",
+      "prompt_slug": "scripturescholar",
+      "prompt_local": "scripturescholar-v1-2-0.txt"
+    },
+    {
+      "title": "Community Connector prompt",
+      "url": "https://files.curry.com/WGTDT-65-Community-Connector-prompt.txt",
+      "category": "Prompts",
+      "description": "Text-file prompt that builds a civic \"Community Connector\" web app for Fredericksburg, TX and Gillespie County.",
+      "mentioned_or_created_by": "Sir Jake",
+      "episodes": [
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65"
+      ],
+      "note_labels": [
+        "Download: the Community Connector prompt (text file) - from Sir Jake"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": "https://files.curry.com/WGTDT-65-Community-Connector-prompt.txt",
+      "prompt_summary": "Builds a \"Community Connector\" civic web app for Fredericksburg, TX 78624 and Gillespie County; header says paste into any AI agent (Claude, ChatGPT, Grok, or any other bot). File is 21.8 KB.",
+      "slug": "community-connector",
+      "display_category": "Prompts",
+      "category_slug": "prompts",
+      "updated": "2026-12-07",
+      "kind": "resource",
+      "prompt_slug": "community-connector",
+      "prompt_local": "community-connector.txt"
+    },
+    {
+      "title": "Paid For Car",
+      "url": "https://paidforcar.com",
+      "category": "Prompts",
+      "description": "Stan Whiddon's car-ownership community; its Build Your Own Tools pages share free Muse prompts, including the Maintenance Tracker.",
+      "mentioned_or_created_by": "Stan Whiddon",
+      "episodes": [
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        },
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65",
+        "https://www.wgtdt.com/p/depth-charge-episode-69"
+      ],
+      "note_labels": [
+        "Paid For Car - Stan Whiddon",
+        "Paid For Car - Stan Whiddon’s Maintenance Tracker prompt"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_pages": [
+        "https://paidforcar.com/build-your-own-tools.html",
+        "https://paidforcar.com/maintenance-tracker.html"
+      ],
+      "prompt_file": null,
+      "slug": "paid-for-car",
+      "display_category": "Prompts",
+      "category_slug": "prompts",
+      "updated": "2026-12-21",
+      "kind": "resource",
+      "prompt_slug": "paid-for-car"
+    },
+    {
+      "title": "Pastor Jimmy's Daily Gratitude Journal prompt",
+      "url": null,
+      "category": "Prompts",
+      "description": "Short Muse prompt printed in the Episode 62 show notes.",
+      "mentioned_or_created_by": "Pastor Jimmy Pruitt",
+      "prompt_text": "Generate a Daily Gratitude Journal, save it in Spaces, send it every morning at 5am.",
+      "episodes": [
+        {
+          "episode": 62,
+          "post": "Butter MaToast - Episode 62",
+          "date": "2026-11-23"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/butter-matoast-episode-62"
+      ],
+      "note_labels": [],
+      "http_status": null,
+      "url_check": "n/a (inline text)",
+      "prompt_file": null,
+      "slug": "daily-gratitude-journal",
+      "display_category": "Prompts",
+      "category_slug": "prompts",
+      "updated": "2026-11-23",
+      "kind": "resource",
+      "prompt_slug": "daily-gratitude-journal",
+      "prompt_local": "daily-gratitude-journal.txt"
+    },
+    {
+      "title": "WGTDT prayer requests app prompt",
+      "url": "https://files.curry.com/WGTDT-68-Prayer-Requests-App-prompt.txt",
+      "category": "Prompts",
+      "description": "Prompt for Muse that builds a prayer list app from every WGTDT transcript.",
+      "mentioned_or_created_by": "Tyler The Wretch",
+      "episodes": [
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment"
+      ],
+      "note_labels": [
+        "files.curry.com/WGTDT-68-Prayer-Requests-App-prompt.txt"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": "https://files.curry.com/WGTDT-68-Prayer-Requests-App-prompt.txt",
+      "prompt_summary": "Builds \"We Get To Do This Prayer Requests\": reads every episode transcript from the RSS feed, lists named people needing prayer newest first, search box, keeps updating after each Monday/Thursday episode. Header credits listener \"The Wretch\" (@tylerthewretch on X, 16 Dec 2026).",
+      "related_url": "https://x.com/tylerthewretch/status/2133318585783050743",
+      "slug": "prayer-requests-app",
+      "display_category": "Prompts",
+      "category_slug": "prompts",
+      "updated": "2026-12-17",
+      "kind": "resource",
+      "prompt_slug": "prayer-requests-app",
+      "prompt_local": "prayer-requests-app.txt"
+    },
+    {
+      "title": "Scripture passages on bible.com (4 verse links)",
+      "url": "https://www.bible.com/bible/116/PSA.37.23.NLT",
+      "category": "Scripture links",
+      "description": "Direct verse links in the notes for episodes 42 and 43 (Ps 37:23, Prov 19:21, Heb 11:8, Rev 4:11). Not resources as such.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 42,
+          "post": "WGTDT -42 - \"Who Owns Your Future?\"",
+          "date": "2026-07-23"
+        },
+        {
+          "episode": 43,
+          "post": "WGTDT - 43 - Danger Will Robinson!",
+          "date": "2026-07-29"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/wgtdt-41-who-owns-your-future",
+        "https://www.wgtdt.com/p/wgtdt-43-danger-will-robinson"
+      ],
+      "note_labels": [
+        "Psalm 37:23 (NLT) — bible.com"
+      ],
+      "http_status": "403",
+      "url_check": "blocked automated check (site refuses bots; not proof of failure)",
+      "prompt_file": null,
+      "passage_urls": [
+        "https://www.bible.com/bible/116/PSA.37.23.NLT",
+        "https://www.bible.com/bible/114/PRO.19.21.NKJV",
+        "https://www.bible.com/bible/111/HEB.11.8.NIV",
+        "https://bible.com/bible/116/rev.4.11.NLT"
+      ],
+      "slug": "scripture-passages-on-bible-com-4-verse-links",
+      "display_category": "Bible & Prayer Tools",
+      "category_slug": "bible-and-prayer-tools",
+      "updated": "2026-07-29",
+      "kind": "resource"
+    },
+    {
+      "title": "Albright Managed Networks",
+      "url": "https://albrightnetworks.com",
+      "category": "Supporter & Listener Businesses",
+      "description": "Listed under Mentioned with no further description.",
+      "mentioned_or_created_by": null,
+      "episodes": [
+        {
+          "episode": 63,
+          "post": "\"Attention! ... Present Bibles!\" - Episode 63",
+          "date": "2026-11-30"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/attention-present-bibles-episode"
+      ],
+      "note_labels": [
+        "Albright Managed Networks"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "albright-managed-networks",
+      "display_category": "Supporter & Listener Businesses",
+      "category_slug": "supporter-and-listener-businesses",
+      "updated": "2026-11-30",
+      "kind": "resource"
+    },
+    {
+      "title": "AmRev Resurrected",
+      "url": "https://amrevresurrected.substack.com",
+      "category": "Supporter & Listener Businesses",
+      "description": "Brett Hahn, author of Made for the Mountains.",
+      "mentioned_or_created_by": "Brett Hahn",
+      "episodes": [
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65"
+      ],
+      "note_labels": [
+        "AmRev Resurrected - Brett Hahn, author of Made for the Mountains"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "amrev-resurrected",
+      "display_category": "Supporter & Listener Businesses",
+      "category_slug": "supporter-and-listener-businesses",
+      "updated": "2026-12-07",
+      "kind": "resource"
+    },
+    {
+      "title": "Image Makers Ink",
+      "url": "https://imagemakersink.com",
+      "category": "Supporter & Listener Businesses",
+      "description": "Resume writing; supporter Linda Lupatkin, \"the Duchess of Jobs\".",
+      "mentioned_or_created_by": "Linda Lupatkin",
+      "episodes": [
+        {
+          "episode": 61,
+          "post": "Noise, News, and the Narrow Way - Episode 61",
+          "date": "2026-11-19"
+        },
+        {
+          "episode": 63,
+          "post": "\"Attention! ... Present Bibles!\" - Episode 63",
+          "date": "2026-11-30"
+        },
+        {
+          "episode": 64,
+          "post": "Cron Job - Episode 64",
+          "date": "2026-12-03"
+        },
+        {
+          "episode": 65,
+          "post": "Digital Nuclear Weapon - Episode 65",
+          "date": "2026-12-07"
+        },
+        {
+          "episode": 66,
+          "post": "This is how it starts ... - Episode 66",
+          "date": "2026-12-10"
+        },
+        {
+          "episode": 67,
+          "post": "Elohim Element - Episode 67",
+          "date": "2026-12-14"
+        },
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        },
+        {
+          "episode": 69,
+          "post": "Depth Charge - Episode 69",
+          "date": "2026-12-21"
+        },
+        {
+          "episode": 70,
+          "post": "Granny’s Special Eggnog - Episode 70",
+          "date": "2026-12-24"
+        },
+        {
+          "episode": 71,
+          "post": "One Word for 2027 - Episode 71",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/noise-news-and-the-narrow-way-episode",
+        "https://www.wgtdt.com/p/attention-present-bibles-episode",
+        "https://www.wgtdt.com/p/cron-job-episode-64",
+        "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65",
+        "https://www.wgtdt.com/p/this-is-how-it-starts-episode-66",
+        "https://www.wgtdt.com/p/elohim-element-episode-67",
+        "https://www.wgtdt.com/p/breaking-news-breaking-discernment",
+        "https://www.wgtdt.com/p/depth-charge-episode-69",
+        "https://www.wgtdt.com/p/grannys-special-eggnog-episode-70",
+        "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      ],
+      "note_labels": [
+        "Linda Lupatkin, the Duchess of Jobs - Image Makers Ink"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "image-makers-ink",
+      "display_category": "Supporter & Listener Businesses",
+      "category_slug": "supporter-and-listener-businesses",
+      "updated": "2026-12-28",
+      "kind": "resource"
+    },
+    {
+      "title": "Small Things and Sacred",
+      "url": "https://smallthingsandsacred.etsy.com",
+      "category": "Supporter & Listener Businesses",
+      "description": "Christian shirts on Etsy.",
+      "mentioned_or_created_by": "Rachel Heinz",
+      "episodes": [
+        {
+          "episode": 58,
+          "post": "Calm in the Chaos - Episode 58",
+          "date": "2026-11-09"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/calm-in-the-chaos-episode-58"
+      ],
+      "note_labels": [
+        "Small Things and Sacred - Rachel Heinz’s Christian shirts on Etsy"
+      ],
+      "http_status": "403",
+      "url_check": "blocked automated check (site refuses bots; not proof of failure)",
+      "prompt_file": null,
+      "slug": "small-things-and-sacred",
+      "display_category": "Supporter & Listener Businesses",
+      "category_slug": "supporter-and-listener-businesses",
+      "updated": "2026-11-09",
+      "kind": "resource"
+    },
+    {
+      "title": "The bronzes of John Bennett",
+      "url": "https://johnbennett.net/",
+      "category": "Supporter & Listener Businesses",
+      "description": "Fredericksburg sculptor.",
+      "mentioned_or_created_by": "John Bennett",
+      "episodes": [
+        {
+          "episode": 58,
+          "post": "Calm in the Chaos - Episode 58",
+          "date": "2026-11-09"
+        }
+      ],
+      "sources": [
+        "https://www.wgtdt.com/p/calm-in-the-chaos-episode-58"
+      ],
+      "note_labels": [
+        "The bronzes of John Bennett, Fredericksburg sculptor"
+      ],
+      "http_status": "200",
+      "url_check": "ok",
+      "prompt_file": null,
+      "slug": "the-bronzes-of-john-bennett",
+      "display_category": "Supporter & Listener Businesses",
+      "category_slug": "supporter-and-listener-businesses",
+      "updated": "2026-11-09",
+      "kind": "resource"
+    }
+  ],
+  "unlinked_mentions": [
+    {
+      "title": "Challenge coin holder STL file",
+      "category": "Community Projects",
+      "description": "Sir M of Spokane 3D-printed a challenge coin holder and gave the show the STL file; Adam said he would \"find a spot to share this\". No download URL found.",
+      "mentioned_or_created_by": "Sir M of Spokane",
+      "episodes": [
+        {
+          "episode": 71,
+          "post": "One Word for 2027",
+          "date": "2026-12-28"
+        }
+      ],
+      "sources": [
+        "transcript ep 71 at 00:47:49"
+      ],
+      "slug": "challenge-coin-holder-stl-file",
+      "display_category": "Community Projects",
+      "category_slug": "community-projects",
+      "updated": "2026-12-28",
+      "kind": "unlinked",
+      "url": null
+    },
+    {
+      "title": "First WGTDT local meetup (Fredericksburg)",
+      "category": "Meetups & Community",
+      "description": "Dustin reported meetup interest (first ask from Virginia) and is adding meetup hosting/RSVP to the GetToNation community page; hosts said the first local WGTDT meetup is planned, settling on April 10th after first saying April 11th. Year not stated in the excerpt.",
+      "mentioned_or_created_by": "Dustin Persek",
+      "episodes": [
+        {
+          "episode": 68,
+          "post": "Breaking News, Broken Discernment - Episode 68",
+          "date": "2026-12-17"
+        }
+      ],
+      "sources": [
+        "transcript ep 68"
+      ],
+      "slug": "first-wgtdt-local-meetup-fredericksburg",
+      "display_category": "Meetups & Community",
+      "category_slug": "meetups-and-community",
+      "updated": "2026-12-17",
+      "kind": "unlinked",
+      "url": null
+    }
+  ],
+  "total_resources": 98
+}

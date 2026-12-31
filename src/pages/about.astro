@@ -1,0 +1,50 @@
+---
+import Base from "../layouts/Base.astro";
+import { resources, unlinked } from "../lib/catalog";
+import { SITE } from "../lib/site";
+---
+<Base
+  title="About"
+  description="WGTDT Index is made by a listener. It is not affiliated with or run by We Get To Do This."
+  path="/about/"
+  current="about"
+  jsonLd={{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+      { "@type": "ListItem", position: 2, name: "About", item: `${SITE.url}/about/` },
+    ],
+  }}
+>
+  <article class="wrap prose">
+    <h1>About this index</h1>
+    <p><strong>Made by a listener. Not affiliated with or run by We Get To Do This.</strong></p>
+    <p>
+      WGTDT Index is kept by {SITE.owner}, a listener who plans to offer it to the show and the community.
+      The show is We Get To Do This, with Adam Curry and Pastor Jimmy Pruitt, at <a href={SITE.showUrl}>wgtdt.com</a>.
+    </p>
+    <p>
+      The Get To Nation is what the community calls itself. Listeners are doers, and they give time, talent, and treasure.
+      This site’s job is indexing: every link, resource, book, tool, community project, and shared AI prompt the research notes could tie to the show.
+    </p>
+    <p>
+      The current dataset has {resources.length} linked entries and {unlinked.length} mentions with no URL.
+      It was compiled from the wgtdt.com archive and related public files. Last updated {SITE.updated}.
+    </p>
+    <h2>Companion listener sites</h2>
+    <ul>
+      <li><a href="https://gettonation.com/">GetToNation</a>, by Dustin Persek, including <a href={SITE.shelfUrl}>the mentioned shelf</a>.</li>
+      <li><a href="https://wegettolearnthis.com/">We Get To Learn This</a>, by Ronald Konijnenburg.</li>
+      <li><a href="http://wgtdtsearch.com">WGTDT Search</a>, noted in the research as redirecting over http.</li>
+    </ul>
+    <p>Those sites are credited here. This index does not copy their logos, the show’s cover art, or other assets.</p>
+    <h2>For machines</h2>
+    <ul>
+      <li><a href="/llms.txt">llms.txt</a></li>
+      <li><a href="/llms-full.txt">llms-full.txt</a></li>
+      <li><a href="/index.json">index.json</a></li>
+      <li><a href="/feed.xml">RSS feed</a></li>
+    </ul>
+  </article>
+</Base>

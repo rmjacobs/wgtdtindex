@@ -1,0 +1,32 @@
+---
+import Base from "../../layouts/Base.astro";
+import { categories, categoryCount } from "../../lib/catalog";
+import { SITE } from "../../lib/site";
+---
+<Base
+  title="Categories"
+  description="Browse the WGTDT Index by category, from prompts and community projects to the news and clips archive."
+  path="/categories/"
+  jsonLd={{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE.url}/` },
+      { "@type": "ListItem", position: 2, name: "Categories", item: `${SITE.url}/categories/` },
+    ],
+  }}
+>
+  <div class="wrap">
+    <h1>Categories</h1>
+    <p class="slash-list">
+      {categories.map((category, i) => (
+        <>
+          <a href={`/categories/${category.slug}/`}>
+            {i > 0 && <span class="sep" aria-hidden="true">/</span>}
+            {category.name}<sup>{categoryCount(category.slug)}</sup>
+          </a>
+        </>
+      ))}
+    </p>
+  </div>
+</Base>

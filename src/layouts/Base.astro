@@ -1,0 +1,109 @@
+---
+import "../styles/global.css";
+import { SITE, absoluteUrl } from "../lib/site";
+
+interface Props {
+  title: string;
+  description: string;
+  path: string;
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  current?: string;
+}
+
+const { title, description, path, jsonLd, current } = Astro.props;
+const canonical = absoluteUrl(path);
+const pageTitle = title === SITE.name ? `${SITE.name} · ${SITE.tagline}` : `${title} · ${SITE.name}`;
+const graph = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={absoluteUrl("/og.jpg")} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content={SITE.locale} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={absoluteUrl("/og.jpg")} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="alternate" type="application/rss+xml" title="WGTDT Index feed" href="/feed.xml" />
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem("wgtdt-theme");
+          var theme = saved === "light" || saved === "dark"
+            ? saved
+            : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+    {graph.map((node) => (
+      <script type="application/ld+json" set:html={JSON.stringify(node)} />
+    ))}
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark" aria-hidden="true">WI</span>
+          <span class="brand-name">WGTDT Index</span>
+        </a>
+        <nav class="nav-desktop" aria-label="Primary">
+          <a href="/search/" aria-current={current === "search" ? "page" : undefined}>Index</a>
+          <a href="/episodes/" aria-current={current === "episodes" ? "page" : undefined}>Episodes</a>
+          <a href="/prompts/" aria-current={current === "prompts" ? "page" : undefined}>Prompts</a>
+          <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
+          <a href="/submit/" aria-current={current === "submit" ? "page" : undefined}>Submit</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false">Dark mode</button>
+      </div>
+    </header>
+    <main id="content">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p><strong>Made by a listener. Not affiliated with or run by We Get To Do This.</strong></p>
+        <p>WGTDT Index is kept by {SITE.owner}, a listener, for the Get To Nation. Last updated {SITE.updated}.</p>
+        <p>
+          Companion listener sites:
+          <a href="https://gettonation.com/">GetToNation</a>,
+          <a href={SITE.shelfUrl}>GetToNation’s shelf</a>,
+          and <a href="https://wegettolearnthis.com/">We Get To Learn This</a>.
+          The show lives at <a href={SITE.showUrl}>wgtdt.com</a>.
+        </p>
+        <p>
+          <a href="/llms.txt">llms.txt</a> ·
+          <a href="/index.json">index.json</a> ·
+          <a href="/feed.xml">RSS</a> ·
+          <a href="/about/">About</a>
+        </p>
+      </div>
+    </footer>
+    <nav class="tabbar" aria-label="Mobile">
+      <a href="/" aria-current={current === "home" ? "page" : undefined}>Home</a>
+      <a href="/search/" aria-current={current === "search" ? "page" : undefined}>Index</a>
+      <a href="/episodes/" aria-current={current === "episodes" ? "page" : undefined}>Episodes</a>
+      <a href="/prompts/" aria-current={current === "prompts" ? "page" : undefined}>Prompts</a>
+      <a href="/about/" aria-current={current === "about" ? "page" : undefined}>About</a>
+    </nav>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
