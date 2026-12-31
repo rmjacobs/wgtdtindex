@@ -8,7 +8,7 @@ export const SITE = {
   shelfUrl: "https://gettonation.com/shelf/",
   owner: "Ryan Jacobs",
   submitIssueUrl: "https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml",
-  updated: "2026-12-30",
+  updated: "2026-12-31",
   locale: "en_US",
 } as const;
 
