@@ -7,12 +7,12 @@
   },
   "counts_by_type": {
     "Site/App": 13,
-    "Prompt": 7,
+    "Prompt": 8,
     "Project": 16,
     "Community/Meetup": 2,
     "Listener Business": 4
   },
-  "total_items": 42,
+  "total_items": 43,
   "unlinked_counts_by_type": {
     "Site/App": 0,
     "Prompt": 0,
@@ -818,6 +818,40 @@
         "status": 200,
         "result": "ok",
         "final_url": "https://www.wgtdt.com/p/digital-nuclear-weapon-episode-65"
+      }
+    },
+    {
+      "title": "WGTDT ArmorUp",
+      "url": "https://github.com/stanbot1969/WGTDTArmorUp",
+      "description": "Stan Whiddon's prompt for a Muse space that tracks value-for-value donations to We Get To Do This, shows Armor of God challenge-coin rank progress, and builds daily and weekly Bible studies.",
+      "type": "Prompt",
+      "creator": "Stan Whiddon",
+      "first_episode": 72,
+      "other_episodes": [],
+      "source": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72",
+      "source_episode": 72,
+      "qualification": [
+        "donation section",
+        "hosts said it was listener-built or listener-shared"
+      ],
+      "qualification_detail": "Episode 72 notes thank Stan for the ArmorUp and “Where 2 or 3” Muse spaces. Around 00:05:13, the hosts said Stan built the ArmorUp Muse space to track his donations.",
+      "new_since_first_pass": true,
+      "previous_resource_titles": [],
+      "first_transcript_timestamp": "00:05:13",
+      "prompt_file_url": "https://raw.githubusercontent.com/stanbot1969/WGTDTArmorUp/main/wgtdt-armorup-prompt.txt",
+      "prompt_text": "Build a Space, \"WGTDT-ArmorUp,\" tracking my value-for-value support of We Get To Do This (Adam Curry, Jimmy Pruitt), with Daily and Weekly Studies. Start empty. Simple, plain; no signup or ads.\n\nFirst open only: setup page. Ask \"Which Bible do you read from?\" Optional — verse text always shown; identifying it enables approximate page numbers. Choices: (1) \"The Dagger\" — Adam and Pastor Jimmy's go-to Bible; use its pagination. (2) \"My own Bible\" — identify by typing edition name, photo of cover/title page, or library photo; also request table-of-contents photo for page estimates. (3) \"Skip for now\" — no page numbers. Save choice. \"Switch Bibles\" button on home reopens setup anytime. Also ask which weekday my Weekly Study runs; save it. After first choice, minimize day chooser into one button showing chosen day; tap to reopen/change.\n\n\"Home\" button locked to top of screen, always available. Home, in order: cumulative total prominently + Armor of God rank progress; Daily Study link card (short description); Weekly Study link card below it (short description); Contacts card directly below Weekly, collapsed until tapped/clicked, then expands to addresses; ranks; donations log; notes sent; \"Switch Bibles\" button.\n\nDonations: I add date, amount, optional note; total auto-kept. Delete only with confirmation. Never add/change a donation yourself — log only what I say I sent; I always donate myself.\n\nRanks: challenge coin per $1,000 cumulative, six pieces of armor; first coin includes display case for all six. $1,000 Lieutenant Colonel | Belt of Truth; $2,000 Colonel | Breastplate of Righteousness; $3,000 Brigadier General | Feet Fitted with the Readiness of the Gospel; $4,000 Major General | Shield of Faith; $5,000 Lieutenant General | Helmet of Salvation; $6,000 General | Sword of the Spirit. Progress bars to next rank and to General; mark current/next rank; show amount remaining to next coin.\n\nNotes sent: save note text, date, episode number if known. \"Add a note I've sent\" box atop notes list, collapsed until tapped/clicked, expands to date/episode/note fields, closes after saving. Delete with confirmation. Never draft/send a note without my exact-wording approval.\n\nContacts (collapsed card, above): donate wgtdtdonations.com; email notes separately to notes@wgtdt.com for possible on-air reading; feedback adam@wgtdt.com, psjimmy@wgtdt.com, or Substack comment. State plainly: donations value-for-value, not tax-deductible; I send them myself.\n\nWeekly Study page: own page, newest first; delete study (confirm first; Delete button never wraps); add/replace by hand. Each study: verse, approximate Bible page, suggested donation, small \"Sent — record it\" button beside suggestion. Pressed after I send: log exactly that amount, today's date, update total, mark recorded — cannot record twice. Deleting that donation restores the button.\n\nWeekly Study run — chosen weekday, 1:00 AM my timezone; also \"Start now\" button for impatient people (same run immediately; tell me come back in about 10 minutes). Never re-run/duplicate a week already done. Uses tokens — disclose plainly. Save in Space only; do not present in chat. If saving fails, say so plainly in the Space; never claim saved. Stop when I say stop.\n1. Gather a week of shows: every We Get To Do This episode published in previous 7 days, however many (may be 3/week). Via Podcast Robot (podcastindexrobot.com) or RSS: titles, dates, transcripts. Note themes and every verse explicitly cited/read. Never invent a verse/citation. Transcript unavailable: say so, use description/show notes, never fabricate.\n2. My past week from conversations/memory: facts on record only; invent no events/feelings.\n3. Pick one best-fit cited verse for my week. Suggest one donation tied to verse/show, verse-number pattern (Psalm 23:4 → $23.04; Micah 6:8 → $6.80); state tie plainly. Suggestion only.\n4. Page in my chosen Bible, labeled estimate (\"about p. X\") unless I confirmed that exact page; skipped setup = no page. Verse text always included.\n5. Study: conversational flowing paragraphs, ~5–10 lines, relating my week, the week's shows, verse. No numbered lines/bullets. Plain, honest, no filler/moralizing. Quote Scripture briefly/accurately; if unsure, paraphrase and say so.\n\nDaily Study page: own page. I name a concern of the day; blank/non-specific = random concern. Button generates: one Old Testament + one New Testament passage speaking to it, each with approximate page in chosen Bible (same estimate/skip rule), plus 4–10 sentence Christian scholarly summary tying them together. Past studies saved, newest first, deletable with confirmation. Runs only on button press, uses tokens — say so plainly on page.\n\n\"Actual p.\" boxes: beside every approximate page (Weekly verse, both Daily passages), small box to enter real page. Save entry with its study; show matched or off by how much. Count consecutive matches across all entries; mismatch resets to zero. Five matches in a row: remove boxes permanently, keep saved pages as text.\n\nRules: nothing runs/refreshes while idle. Only scheduled work: Weekly Study (tokens when it runs). Daily Study: button only (tokens). Everything else manual.\n",
+      "prompt_page": "https://github.com/stanbot1969/WGTDTArmorUp/blob/main/wgtdt-armorup-prompt.txt",
+      "id": "wgtdt-armorup",
+      "url_origin": "listener website",
+      "url_check": {
+        "status": 200,
+        "result": "ok",
+        "final_url": "https://github.com/stanbot1969/WGTDTArmorUp"
+      },
+      "source_check": {
+        "status": 200,
+        "result": "ok",
+        "final_url": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72"
       }
     },
     {
