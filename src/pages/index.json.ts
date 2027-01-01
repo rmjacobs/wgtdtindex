@@ -14,6 +14,7 @@ export const GET: APIRoute = () => {
     submit: `${SITE.url}/submit/`,
     submitIssue: SITE.submitIssueUrl,
     ...published,
+    generated: SITE.updated,
     counts_by_type: counts,
     total_items: items.length,
     items,

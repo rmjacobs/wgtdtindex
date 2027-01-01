@@ -41,6 +41,8 @@ The site and its exports (`/index.json`, `/llms.txt`, `/llms-full.txt`, `/feed.x
 
 Keep one entry per item. A later weekly pass can propose new objects in the same shape.
 
+The Last updated date on the site and in the exports follows the latest commit that changed `src/data/community.json`. You do not need to edit `generated` or `src/lib/site.ts` when you add an item. `generated` is a fallback if git history is unavailable at build time.
+
 The site invites listeners to send in items at [wgtdtindex.com/submit/](https://wgtdtindex.com/submit/). The Suggest a link button opens an email with the subject `WGTDT Index suggestion: <title>` and fields for the title, URL, creator, what it is, and the episode where it was mentioned, if known. The address is assembled in the browser so it is not published as plain text.
 
 The same suggestion can also be filed with the GitHub issue template [`suggest-a-link.yml`](https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml).
@@ -67,7 +69,7 @@ Useful generated files:
 
 ## Deploy
 
-The workflow in `.github/workflows/pages.yml` builds the site and deploys it with `actions/deploy-pages` on every push to `main`. It can also be started by hand (`workflow_dispatch`).
+The workflow in `.github/workflows/pages.yml` builds the site and deploys it with `actions/deploy-pages` on every push to `main`. It can also be started by hand (`workflow_dispatch`). The checkout step fetches full git history so the build can set Last updated from the latest catalog commit.
 
 The repository’s Pages settings use GitHub Actions as the source and `wgtdtindex.com` as the custom domain. The domain’s DNS is managed in Cloudflare and points at GitHub Pages.
 
