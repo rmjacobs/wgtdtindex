@@ -18,7 +18,7 @@
     "Prompt": 0,
     "Project": 4,
     "Community/Meetup": 0,
-    "Listener Business": 0
+    "Listener Business": 1
   },
   "items": [
     {
@@ -1461,19 +1461,21 @@
   ],
   "unlinked_mentions": [
     {
-      "title": "Challenge coin holder STL file",
+      "title": "Challenge coin holder and stands",
       "url": null,
-      "description": "3D-printed circular challenge coin holder; the creator gave the show the STL file.",
+      "description": "3D-printed circular challenge coin holder; the creator gave the show the STL file. He also made 12 designs of 3D-printed challenge coin stands, including a flying V guitar, a Les Paul, and one showing the hosts’ families. Thanked in the Episode 72 supporter section.",
       "type": "Project",
       "creator": "Sir M of Spokane",
       "first_episode": 71,
-      "other_episodes": [],
+      "other_episodes": [
+        72
+      ],
       "source": "https://www.wgtdt.com/p/one-word-for-2027-episode-71",
       "source_episode": 71,
       "qualification": [
         "hosts said it was listener-built or listener-shared"
       ],
-      "qualification_detail": "Episode 71: hosts said Sir M of Spokane made the holder and gave them the STL file.",
+      "qualification_detail": "Episode 71: hosts said Sir M of Spokane made the holder and gave them the STL file. Episode 72 notes thank him for the 3D-printed coin stands.",
       "new_since_first_pass": true,
       "previous_resource_titles": [],
       "notes": "No public download link found.",
@@ -1482,6 +1484,30 @@
         "status": 200,
         "result": "ok",
         "final_url": "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
+      }
+    },
+    {
+      "title": "Bo Lacoste's pickle ministry",
+      "url": null,
+      "description": "Louisiana dill pickles Bo Lacoste sent the hosts with a list of scriptures. Faith-based pickle ministry that cannot sell across state lines. No website; public contact email: LouisianaDillPickles@gmail.com.",
+      "type": "Listener Business",
+      "creator": "Bo Lacoste",
+      "first_episode": 72,
+      "other_episodes": [],
+      "source": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72",
+      "source_episode": 72,
+      "qualification": [
+        "donation section"
+      ],
+      "qualification_detail": "Episode 72 notes thank Bo Lacoste for the pickles and the scripture list and list Bo Lacoste’s pickle ministry.",
+      "new_since_first_pass": true,
+      "previous_resource_titles": [],
+      "notes": "No website. Public contact email only.",
+      "id": "bo-lacoste-pickle-ministry",
+      "source_check": {
+        "status": 200,
+        "result": "ok",
+        "final_url": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72"
       }
     },
     {
