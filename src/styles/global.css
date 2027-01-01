@@ -252,16 +252,19 @@ button.button {
   min-height: 48px;
   border: 0;
   border-radius: 999px;
-  padding: 0 18px;
+  padding: 10px 18px;
   background: var(--brass);
   color: #122b56;
   font: inherit;
   font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
   text-decoration: none;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
+  max-width: 100%;
 }
 
 .button.secondary {

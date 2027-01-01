@@ -43,6 +43,48 @@ for (const prompt of prompts) {
   }
 }
 
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function mailtoAddress(url) {
+  if (typeof url !== "string" || !url.trim().toLowerCase().startsWith("mailto:")) return null;
+  const raw = url.trim().slice("mailto:".length).split("?")[0];
+  if (!raw) return null;
+  try {
+    return decodeURIComponent(raw);
+  } catch {
+    return raw;
+  }
+}
+
+for (const item of data.items) {
+  const mailto = mailtoAddress(item.url);
+  if (mailto !== null) {
+    if (!EMAIL.test(mailto)) {
+      console.error(`Item ${item.id} has an invalid mailto URL: ${item.url}`);
+      process.exit(1);
+    }
+    // mailto links are contact addresses, not HTTP pages. Do not treat them as
+    // fetch failures or 404s; a stored error check would hide a working email.
+    if (item.url_check?.result === "error") {
+      console.error(`Item ${item.id} has a mailto URL marked as a link-check error`);
+      process.exit(1);
+    }
+    continue;
+  }
+
+  let parsed;
+  try {
+    parsed = new URL(item.url);
+  } catch {
+    console.error(`Item ${item.id} has an invalid URL: ${item.url}`);
+    process.exit(1);
+  }
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    console.error(`Item ${item.id} URL must be http(s) or mailto: ${item.url}`);
+    process.exit(1);
+  }
+}
+
 for (const mention of mentions) {
   if (mention.url) {
     console.error(`Unlinked mention ${mention.id} should not have a url`);

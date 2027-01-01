@@ -19,7 +19,7 @@ News clips, general books, other people’s podcasts, organizations, host projec
 Each linked item has:
 
 - `id`, a stable slug of lowercase letters, numbers, and hyphens
-- `title`, `url`, `description`
+- `title`, `url`, `description`. A working `url` may be an `http`/`https` page, or a `mailto:` address when the only public contact is email.
 - `type`: `Site/App`, `Prompt`, `Project`, `Listener Business`, or `Community/Meetup`
 - `creator`
 - `first_episode`, or `null` when the item was not named on air
@@ -27,7 +27,7 @@ Each linked item has:
 - `url_check` when a link has been checked
 - prompt fields when the item is a prompt: `prompt_text`, and `prompt_file_url` or `prompt_page` when an original is known
 
-The site and its exports (`/index.json`, `/llms.txt`, `/llms-full.txt`, `/feed.xml`) publish only items with a working link. `unlinked_mentions` is optional and keeps research notes on things the show named when no link is known. Those entries, and any item whose `url_check.result` is `error`, stay hidden. To publish one, put it in `items` with a working `url` and update or remove its `url_check`.
+The site and its exports (`/index.json`, `/llms.txt`, `/llms-full.txt`, `/feed.xml`) publish only items with a working link, including `mailto:` contacts. `unlinked_mentions` is optional and keeps research notes on things the show named when no link is known. Those entries, and any item whose `url_check.result` is `error`, stay hidden. To publish one, put it in `items` with a working `url` and update or remove its `url_check`.
 
 ## How to add an item
 
