@@ -1,3 +1,5 @@
+import { catalogUpdatedDate } from "./catalog-date";
+
 export const SITE = {
   name: "WGTDT Index",
   url: "https://wgtdtindex.com",
@@ -7,9 +9,9 @@ export const SITE = {
   showUrl: "https://www.wgtdt.com/",
   owner: "Ryan Jacobs",
   submitIssueUrl: "https://github.com/rmjacobs/wgtdtindex/issues/new?template=suggest-a-link.yml",
-  updated: "2026-12-31",
+  updated: catalogUpdatedDate(),
   locale: "en_US",
-} as const;
+};
 
 export function suggestionDraft(options: {
   title?: string;
