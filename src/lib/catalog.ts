@@ -62,12 +62,40 @@ export function promptHref(item: Item): string {
   return `/prompts/${item.id}/`;
 }
 
-export function hostOf(url: string): string {
+export function isMailto(url: string): boolean {
+  return url.trim().toLowerCase().startsWith("mailto:");
+}
+
+export function emailOf(url: string): string | null {
+  if (!isMailto(url)) return null;
+  const raw = url.trim().slice("mailto:".length).split("?")[0];
+  if (!raw) return null;
   try {
-    return new URL(url).hostname.replace(/^www\./, "");
+    return decodeURIComponent(raw);
+  } catch {
+    return raw;
+  }
+}
+
+export function hostOf(url: string): string {
+  const email = emailOf(url);
+  if (email) return email;
+  try {
+    const parsed = new URL(url);
+    if (parsed.protocol === "mailto:") return parsed.pathname || url;
+    return parsed.hostname.replace(/^www\./, "");
   } catch {
     return url;
   }
+}
+
+export function linkLabel(url: string): string {
+  if (isMailto(url)) {
+    const email = emailOf(url);
+    return email ? `Email ${email}` : "Email";
+  }
+  const host = hostOf(url);
+  return host ? `Open ${host}` : "Open link";
 }
 
 export function searchBlob(item: Item): string {

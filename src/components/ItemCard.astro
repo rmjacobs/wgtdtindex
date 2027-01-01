@@ -1,5 +1,5 @@
 ---
-import { hostOf, promptHref, searchBlob, typeLabel, typeSlug, type Item } from "../lib/catalog";
+import { linkLabel, promptHref, searchBlob, typeLabel, typeSlug, type Item } from "../lib/catalog";
 
 interface Props {
   item: Item;
@@ -30,7 +30,7 @@ const httpOnly = item.url?.startsWith("http://wgtdtsearch.com");
   {!item.source && item.first_episode_source && <p class="muted">{item.first_episode_source}</p>}
   {httpOnly && <p class="muted">This address works over http.</p>}
   <div class="card-actions">
-    {item.url && <a class="button" href={item.url}>Open {hostOf(item.url)}</a>}
+    {item.url && <a class="button" href={item.url}>{linkLabel(item.url)}</a>}
     {prompt && <a class="button secondary" href={promptHref(item)}>Read prompt</a>}
     {prompt && <button class="button secondary" type="button" data-copy-url={`/prompts/${item.id}.txt`}>Copy prompt</button>}
     {item.source && <a href={item.source}>Source</a>}

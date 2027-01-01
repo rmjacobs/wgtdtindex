@@ -10,15 +10,15 @@
     "Prompt": 7,
     "Project": 16,
     "Community/Meetup": 2,
-    "Listener Business": 3
+    "Listener Business": 4
   },
-  "total_items": 41,
+  "total_items": 42,
   "unlinked_counts_by_type": {
     "Site/App": 0,
     "Prompt": 0,
     "Project": 4,
     "Community/Meetup": 0,
-    "Listener Business": 1
+    "Listener Business": 0
   },
   "items": [
     {
@@ -1457,6 +1457,36 @@
         "final_url": "https://jeremyryanslate.com/podcast-2/"
       },
       "source_check": null
+    },
+    {
+      "title": "Bo Lacoste's pickle ministry",
+      "url": "mailto:LouisianaDillPickles@gmail.com",
+      "description": "Louisiana dill pickles Bo Lacoste sent the hosts with a list of scriptures. Faith-based pickle ministry that cannot sell across state lines.",
+      "type": "Listener Business",
+      "creator": "Bo Lacoste",
+      "first_episode": 72,
+      "other_episodes": [],
+      "source": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72",
+      "source_episode": 72,
+      "qualification": [
+        "donation section"
+      ],
+      "qualification_detail": "Episode 72 notes thank Bo Lacoste for the pickles and the scripture list and list Bo Lacoste’s pickle ministry.",
+      "new_since_first_pass": true,
+      "previous_resource_titles": [],
+      "notes": "No website. Public contact is the mailto address listed in the Episode 72 show notes.",
+      "id": "bo-lacoste-pickle-ministry",
+      "url_origin": "show notes",
+      "url_check": {
+        "status": null,
+        "result": "ok",
+        "final_url": "mailto:LouisianaDillPickles@gmail.com"
+      },
+      "source_check": {
+        "status": 200,
+        "result": "ok",
+        "final_url": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72"
+      }
     }
   ],
   "unlinked_mentions": [
@@ -1484,30 +1514,6 @@
         "status": 200,
         "result": "ok",
         "final_url": "https://www.wgtdt.com/p/one-word-for-2027-episode-71"
-      }
-    },
-    {
-      "title": "Bo Lacoste's pickle ministry",
-      "url": null,
-      "description": "Louisiana dill pickles Bo Lacoste sent the hosts with a list of scriptures. Faith-based pickle ministry that cannot sell across state lines. No website; public contact email: LouisianaDillPickles@gmail.com.",
-      "type": "Listener Business",
-      "creator": "Bo Lacoste",
-      "first_episode": 72,
-      "other_episodes": [],
-      "source": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72",
-      "source_episode": 72,
-      "qualification": [
-        "donation section"
-      ],
-      "qualification_detail": "Episode 72 notes thank Bo Lacoste for the pickles and the scripture list and list Bo Lacoste’s pickle ministry.",
-      "new_since_first_pass": true,
-      "previous_resource_titles": [],
-      "notes": "No website. Public contact email only.",
-      "id": "bo-lacoste-pickle-ministry",
-      "source_check": {
-        "status": 200,
-        "result": "ok",
-        "final_url": "https://www.wgtdt.com/p/we-gre-up-with-this-episode-72"
       }
     },
     {
